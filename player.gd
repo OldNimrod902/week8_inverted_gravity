@@ -5,17 +5,22 @@ extends CharacterBody2D
 const SPEED = 350.0
 const JUMP_VELOCITY = -500.0
 
+var gravity_modifier = 1
 
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		velocity += get_gravity() * delta * gravity_modifier
 
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
-		velocity.y = JUMP_VELOCITY
+	if Input.is_action_just_pressed("jump"):
+		velocity.y = JUMP_VELOCITY * gravity_modifier
 
-	var direction := Input.get_axis("ui_left", "ui_right")
+	if Input.is_action_just_pressed("gravity_change"):
+		gravity_modifier = gravity_modifier * (-1)
+
+	var direction := Input.get_axis("move_left", "move_right")
 	if direction:
 		velocity.x = direction * SPEED
+		animation.flip_h = direction < 0
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 	if not is_on_floor():
