@@ -257,11 +257,11 @@ size = Vector2(56, 56)
 script = ExtResource("1_onrkg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1181790307]
-position = Vector2(20.999996, 9.999996)
+position = Vector2(24, 16)
 scale = Vector2(3.8125, 3.625)
 sprite_frames = SubResource("SpriteFrames_b7bry")
 animation = &"jump"
-frame_progress = 0.05571809
+frame_progress = 0.99557304
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=453460035]
 position = Vector2(28, 28)
