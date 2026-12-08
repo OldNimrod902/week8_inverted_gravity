@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cj16q7cqfw8j1"]
+
+[ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://dpkylnbibppk7" path="res://main_menu.gd" id="1_7vrkn"]
+
+[node name="Control" type="Control" unique_id=222969294]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7vrkn")
+
+[node name="PlayButton" type="Button" parent="." unique_id=304110416]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 512.0
+offset_right = 384.0
+offset_bottom = 576.0
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 22
+text = "Play"
+
+[node name="SettingsButton" type="Button" parent="." unique_id=694021842]
+layout_mode = 0
+offset_left = 400.0
+offset_top = 512.0
+offset_right = 576.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 20
+text = "Settings"
+
+[node name="CreditsBetting" type="Button" parent="." unique_id=550478427]
+layout_mode = 0
+offset_left = 592.0
+offset_top = 512.0
+offset_right = 768.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 20
+text = "Credits"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=457241433]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 128.0
+offset_right = 416.0
+offset_bottom = 256.0
+theme_override_fonts/normal_font = ExtResource("1_06t4h")
+theme_override_font_sizes/normal_font_size = 44
+text = "Upside Juice"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1850364218]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 640.0
+offset_right = 512.0
+offset_bottom = 704.0
+theme_override_font_sizes/normal_font_size = 16
+text = "By Timoti902 for Terra"
+
+[connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
