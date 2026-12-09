@@ -1,11 +1,13 @@
 [gd_scene format=4 uid="uid://bn1g6uxmgfg1q"]
 
+[ext_resource type="Script" uid="uid://cvcipqfkv277i" path="res://levels/level_1.gd" id="1_l53as"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_vn7o3"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_jirdo"]
 [ext_resource type="PackedScene" uid="uid://swdtk1t7oorh" path="res://player.tscn" id="3_bt44k"]
 [ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="4_btoec"]
 [ext_resource type="FontFile" uid="uid://du4nrfnwhar28" path="res://assets/fonts/PixelOperator8.ttf" id="4_n46q3"]
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="5_btoec"]
+[ext_resource type="PackedScene" uid="uid://d2gheu4q80fv4" path="res://level_ui.tscn" id="7_gwceb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jirdo"]
 texture = ExtResource("1_vn7o3")
@@ -222,6 +224,7 @@ sources/0 = SubResource("TileSetAtlasSource_jirdo")
 sources/1 = SubResource("TileSetAtlasSource_bt44k")
 
 [node name="level_1" type="Node2D" unique_id=364794840]
+script = ExtResource("1_l53as")
 
 [node name="Background" type="TileMapLayer" parent="." unique_id=481545316]
 scale = Vector2(3.4790905, 3.465495)
@@ -260,7 +263,21 @@ theme_override_fonts/normal_font = ExtResource("4_n46q3")
 theme_override_fonts/bold_font = ExtResource("5_btoec")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
-text = "Press [bgcolor=#383838][b]E[/b][/bgcolor] to turn gravity upside down"
+text = "Press [bgcolor=#383838][b]SHIFT[/b][/bgcolor] to turn gravity upside down"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="." unique_id=905470612]
+offset_left = 2224.0
+offset_top = 330.0
+offset_right = 2400.0
+offset_bottom = 466.0
+theme_override_constants/line_separation = 10
+theme_override_fonts/normal_font = ExtResource("4_n46q3")
+theme_override_fonts/bold_font = ExtResource("5_btoec")
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+text = "Collect a fruit by pressing [bgcolor=#383838][b]E[/b][/bgcolor]."
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -292,3 +309,5 @@ bbcode_enabled = true
 text = "Use [bgcolor=#383838][b]A[/b][/bgcolor] and [bgcolor=#383838][b]D[/b][/bgcolor], or [bgcolor=#383838][b]<[/b][/bgcolor] and [bgcolor=#383838][b]>[/b][/bgcolor] to move sideways"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="level_ui" parent="." unique_id=1968522425 instance=ExtResource("7_gwceb")]
