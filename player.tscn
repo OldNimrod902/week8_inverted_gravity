@@ -251,18 +251,18 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x1h7o"]
-size = Vector2(56, 56)
+size = Vector2(56, 96)
 
 [node name="player" type="CharacterBody2D" unique_id=33604250]
 script = ExtResource("1_onrkg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1181790307]
-position = Vector2(24, 16)
-scale = Vector2(3.8125, 3.625)
+position = Vector2(24, 9.000001)
+scale = Vector2(3.8125, 4.0625005)
 sprite_frames = SubResource("SpriteFrames_b7bry")
 animation = &"jump"
 frame_progress = 0.99557304
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=453460035]
-position = Vector2(28, 28)
+position = Vector2(28, 8)
 shape = SubResource("RectangleShape2D_x1h7o")

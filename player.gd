@@ -17,6 +17,7 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("gravity_change"):
 		gravity_modifier = gravity_modifier * (-1)
 		up_direction = Vector2(0, -gravity_modifier)
+		animation.flip_v = !animation.flip_v
 
 	var direction := Input.get_axis("move_left", "move_right")
 	if direction:
