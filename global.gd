@@ -1,6 +1,10 @@
 extends Node
 
 var canReverseGravity = true
+var current_item = 0
+
+var max_gravity_change = 0
+var current_gravity_changes = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

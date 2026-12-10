@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://5cx3cg08sctb"]
+
+[ext_resource type="Texture2D" uid="uid://dfpeg4r1qr2ol" path="res://assets/sprites/fruit.png" id="1_43b3q"]
+[ext_resource type="Script" uid="uid://4ect55qj45r3" path="res://items/fruit_epic.gd" id="2_43b3q"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_x1h7o"]
+radius = 7.5041656
+
+[node name="fruit_epic" type="Sprite2D" unique_id=948848207]
+scale = Vector2(4, 4)
+texture = ExtResource("1_43b3q")
+region_enabled = true
+region_rect = Rect2(32, 32, 16, 16)
+script = ExtResource("2_43b3q")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=134603676]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=747058845]
+shape = SubResource("CircleShape2D_x1h7o")

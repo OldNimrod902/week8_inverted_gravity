@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://d2gheu4q80fv4"]
 
+[ext_resource type="Script" uid="uid://ddkdhue4c0rwa" path="res://level_ui.gd" id="1_41gx8"]
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_ktgpk"]
+[ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_awnb2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x1h7o"]
+atlas = ExtResource("2_awnb2")
+region = Rect2(0, 112, 16, 16)
 
 [node name="level_ui" type="CanvasLayer" unique_id=1968522425]
+script = ExtResource("1_41gx8")
 
 [node name="Quest_text" type="RichTextLabel" parent="." unique_id=1387424575]
 offset_left = 602.0
@@ -82,3 +89,47 @@ theme_override_font_sizes/italics_font_size = 12
 bbcode_enabled = true
 text = "1[i] max 10"
 vertical_alignment = 1
+
+[node name="keybind_reverse" type="RichTextLabel" parent="Reverse_bar" unique_id=498425782]
+clip_contents = false
+layout_mode = 0
+offset_left = 69.0
+offset_top = 679.0
+offset_right = 248.0
+offset_bottom = 704.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6666667)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/normal_font_size = 16
+theme_override_font_sizes/bold_font_size = 14
+bbcode_enabled = true
+text = "[bgcolor=#383838][b]SHIFT[/b][/bgcolor]"
+
+[node name="inventory" type="ColorRect" parent="." unique_id=1944149136]
+offset_left = 456.0
+offset_top = 632.0
+offset_right = 512.0
+offset_bottom = 688.0
+color = Color(0, 0.18039216, 0.34509805, 1)
+
+[node name="item" type="TextureRect" parent="inventory" unique_id=191567886]
+layout_mode = 0
+offset_top = -16.0
+offset_right = 56.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_x1h7o")
+
+[node name="keybind_inventory" type="RichTextLabel" parent="." unique_id=496506230]
+clip_contents = false
+offset_left = 456.0
+offset_top = 679.0
+offset_right = 512.0
+offset_bottom = 704.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6666667)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/normal_font_size = 16
+theme_override_font_sizes/bold_font_size = 14
+bbcode_enabled = true
+text = "[bgcolor=#383838][b]E[/b][/bgcolor]"
+horizontal_alignment = 1

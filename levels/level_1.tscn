@@ -8,7 +8,9 @@
 [ext_resource type="FontFile" uid="uid://du4nrfnwhar28" path="res://assets/fonts/PixelOperator8.ttf" id="4_n46q3"]
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="5_btoec"]
 [ext_resource type="PackedScene" uid="uid://d2gheu4q80fv4" path="res://level_ui.tscn" id="7_gwceb"]
-[ext_resource type="Texture2D" uid="uid://dfpeg4r1qr2ol" path="res://assets/sprites/fruit.png" id="9_3sk1a"]
+[ext_resource type="PackedScene" uid="uid://dso3elrn4vp70" path="res://items/fruit_orange.tscn" id="9_3sk1a"]
+[ext_resource type="PackedScene" uid="uid://g274v6d32iim" path="res://items/fruit_green.tscn" id="10_5ot28"]
+[ext_resource type="PackedScene" uid="uid://5cx3cg08sctb" path="res://items/fruit_epic.tscn" id="11_aerfg"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jirdo"]
 texture = ExtResource("1_vn7o3")
@@ -314,9 +316,11 @@ vertical_alignment = 1
 
 [node name="level_ui" parent="." unique_id=1968522425 instance=ExtResource("7_gwceb")]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1450112244]
-position = Vector2(2499, 440)
-scale = Vector2(4, 4)
-texture = ExtResource("9_3sk1a")
-region_enabled = true
-region_rect = Rect2(0, 16, 16, 16)
+[node name="fruit_orange" parent="." unique_id=948848207 instance=ExtResource("9_3sk1a")]
+position = Vector2(2499, 448)
+
+[node name="fruit_green" parent="." unique_id=1879173083 instance=ExtResource("10_5ot28")]
+position = Vector2(2724, 176)
+
+[node name="fruit_epic" parent="." unique_id=409612540 instance=ExtResource("11_aerfg")]
+position = Vector2(3614, 380)
