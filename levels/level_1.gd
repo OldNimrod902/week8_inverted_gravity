@@ -19,3 +19,5 @@ func _process(delta: float) -> void:
 		Global.current_gravity_changes -= 1
 	if Global.current_gravity_changes == 0:
 		Global.canReverseGravity = false
+	else:
+		Global.canReverseGravity = true

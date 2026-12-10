@@ -105,6 +105,22 @@ theme_override_font_sizes/bold_font_size = 14
 bbcode_enabled = true
 text = "[bgcolor=#383838][b]SHIFT[/b][/bgcolor]"
 
+[node name="warning" type="RichTextLabel" parent="Reverse_bar" unique_id=1707081502]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 543.0
+offset_right = 352.0
+offset_bottom = 625.0
+theme_override_colors/default_color = Color(0.9764706, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.69411767)
+theme_override_constants/shadow_outline_size = 0
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/normal_font = ExtResource("1_ktgpk")
+theme_override_font_sizes/normal_font_size = 20
+text = "RAN OUT OF GRAVITY CHANGERS"
+vertical_alignment = 2
+
 [node name="inventory" type="ColorRect" parent="." unique_id=1944149136]
 offset_left = 456.0
 offset_top = 632.0

@@ -3,6 +3,7 @@ extends CanvasLayer
 @onready var inventory_item = $inventory/item
 @onready var UI_reverse_number = $Reverse_bar/bar_number
 @onready var UI_reverse_bar = $Reverse_bar/bar_main_rect
+@onready var warning = $Reverse_bar/warning
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
@@ -31,6 +32,14 @@ func _process(delta: float) -> void:
 
 	if Input.is_action_just_pressed("interact"):
 		Global.current_item = 0
-
+	
+	if Global.current_gravity_changes > Global.max_gravity_change:
+		Global.current_gravity_changes = Global.max_gravity_change
+	
+	if Global.current_gravity_changes == 0:
+		warning.show()
+	else:
+		warning.hide()
+	
 	UI_reverse_number.text = str(Global.current_gravity_changes) + "[i] max " + str(Global.max_gravity_change) 
 	UI_reverse_bar.size.x = 342.0 * (float(Global.current_gravity_changes) / Global.max_gravity_change)
