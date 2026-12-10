@@ -6,9 +6,9 @@
 
 [node name="Quest_text" type="RichTextLabel" parent="." unique_id=1387424575]
 offset_left = 602.0
-offset_top = 106.0
+offset_top = 135.0
 offset_right = 1195.0
-offset_bottom = 255.0
+offset_bottom = 284.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6666667)
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_offset_y = 1
@@ -18,9 +18,9 @@ horizontal_alignment = 2
 
 [node name="Quest_title" type="RichTextLabel" parent="." unique_id=61908503]
 offset_left = 602.0
-offset_top = 44.0
+offset_top = 53.0
 offset_right = 1195.0
-offset_bottom = 94.0
+offset_bottom = 103.0
 theme_override_colors/default_color = Color(0.92128754, 0.9489588, 0.5179846, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.69411767)
 theme_override_constants/shadow_outline_size = 0
@@ -43,4 +43,42 @@ theme_override_font_sizes/normal_font_size = 15
 theme_override_font_sizes/bold_font_size = 24
 bbcode_enabled = true
 text = "[b]00:00[/b] remaining"
+vertical_alignment = 1
+
+[node name="Reverse_bar" type="Control" parent="." unique_id=857385180]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bar_background" type="ColorRect" parent="Reverse_bar" unique_id=34308870]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 640.0
+offset_right = 416.0
+offset_bottom = 672.0
+color = Color(0, 0.18039216, 0.34509805, 1)
+
+[node name="bar_main_rect" type="ColorRect" parent="Reverse_bar" unique_id=2058390927]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 645.0
+offset_right = 411.0
+offset_bottom = 667.0
+color = Color(0.31268954, 0.7165578, 0.8962859, 1)
+
+[node name="bar_number" type="RichTextLabel" parent="Reverse_bar" unique_id=723744898]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 627.0
+offset_right = 374.0
+offset_bottom = 688.0
+theme_override_colors/default_color = Color(0.3137255, 0.7176471, 0.8980392, 1)
+theme_override_colors/font_outline_color = Color(0, 0.18039216, 0.34509805, 1)
+theme_override_constants/outline_size = 16
+theme_override_fonts/normal_font = ExtResource("1_ktgpk")
+theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/italics_font_size = 12
+bbcode_enabled = true
+text = "1[i] max 10"
 vertical_alignment = 1

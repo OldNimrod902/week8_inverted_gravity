@@ -8,6 +8,7 @@
 [ext_resource type="FontFile" uid="uid://du4nrfnwhar28" path="res://assets/fonts/PixelOperator8.ttf" id="4_n46q3"]
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="5_btoec"]
 [ext_resource type="PackedScene" uid="uid://d2gheu4q80fv4" path="res://level_ui.tscn" id="7_gwceb"]
+[ext_resource type="Texture2D" uid="uid://dfpeg4r1qr2ol" path="res://assets/sprites/fruit.png" id="9_3sk1a"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jirdo"]
 texture = ExtResource("1_vn7o3")
@@ -268,16 +269,17 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="RichTextLabel4" type="RichTextLabel" parent="." unique_id=905470612]
-offset_left = 2224.0
-offset_top = 330.0
-offset_right = 2400.0
-offset_bottom = 466.0
+offset_left = 2001.0
+offset_top = 135.0
+offset_right = 2367.0
+offset_bottom = 300.0
 theme_override_constants/line_separation = 10
 theme_override_fonts/normal_font = ExtResource("4_n46q3")
 theme_override_fonts/bold_font = ExtResource("5_btoec")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
-text = "Collect a fruit by pressing [bgcolor=#383838][b]E[/b][/bgcolor]."
+text = "Collect fruits to recharge your gravity turning ability
+Not all color grant the same recharge though"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -311,3 +313,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="level_ui" parent="." unique_id=1968522425 instance=ExtResource("7_gwceb")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1450112244]
+position = Vector2(2499, 440)
+scale = Vector2(4, 4)
+texture = ExtResource("9_3sk1a")
+region_enabled = true
+region_rect = Rect2(0, 16, 16, 16)

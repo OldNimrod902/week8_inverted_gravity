@@ -14,7 +14,7 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY * gravity_modifier
 
-	if Input.is_action_just_pressed("gravity_change"):
+	if Input.is_action_just_pressed("gravity_change") and Global.canReverseGravity:
 		gravity_modifier = gravity_modifier * (-1)
 		up_direction = Vector2(0, -gravity_modifier)
 		animation.flip_v = !animation.flip_v
