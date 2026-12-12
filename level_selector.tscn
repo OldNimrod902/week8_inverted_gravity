@@ -1,0 +1,483 @@
+[gd_scene format=4 uid="uid://bnr7p1qjdu2oi"]
+
+[ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_2db0o"]
+[ext_resource type="Script" uid="uid://cf43srtoh00k" path="res://level_selector.gd" id="1_sn3u0"]
+[ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_gcooo"]
+[ext_resource type="Texture2D" uid="uid://ppv3kixaqfxi" path="res://assets/ui_buttons/Play.png" id="2_sn3u0"]
+[ext_resource type="Texture2D" uid="uid://pr3hyy7g8hv2" path="res://assets/ui_buttons/Back.png" id="3_3o3bh"]
+[ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="3_7d84g"]
+[ext_resource type="FontFile" uid="uid://du4nrfnwhar28" path="res://assets/fonts/PixelOperator8.ttf" id="6_7d84g"]
+[ext_resource type="Texture2D" uid="uid://ccb1no5s6qp3e" path="res://assets/sprites/blender.png" id="8_h538p"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h538p"]
+texture = ExtResource("2_gcooo")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:2/0 = 0
+10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+8:9/0 = 0
+8:10/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+9:10/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+10:10/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+11:10/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fgv24"]
+texture = ExtResource("3_7d84g")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:0/0/physics_layer_0/polygon_0/one_way = true
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0/physics_layer_0/polygon_0/one_way = true
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0/physics_layer_0/polygon_0/one_way = true
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0/physics_layer_0/polygon_0/one_way = true
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0/physics_layer_0/polygon_0/one_way = true
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:3/0/physics_layer_0/polygon_0/one_way = true
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:3/0/physics_layer_0/polygon_0/one_way = true
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0/physics_layer_0/polygon_0/one_way = true
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0/physics_layer_0/polygon_0/one_way = true
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0/physics_layer_0/polygon_0/one_way = true
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0/physics_layer_0/polygon_0/one_way = true
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0/physics_layer_0/polygon_0/one_way = true
+
+[sub_resource type="TileSet" id="TileSet_y25pb"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_h538p")
+sources/1 = SubResource("TileSetAtlasSource_fgv24")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gcooo"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.0006898099, 0.12951484, 0.53092813, 1)
+border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
+expand_margin_left = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7d84g"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
+corner_detail = 5
+expand_margin_right = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h538p"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.00023699582, 0.058278754, 0.30789033, 1)
+border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fgv24"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
+corner_detail = 5
+
+[sub_resource type="Animation" id="Animation_h538p"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(831.99994, 312)]
+}
+
+[sub_resource type="Animation" id="Animation_fgv24"]
+resource_name = "floating"
+length = 3.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(831.99994, 312), Vector2(831.99994, 288)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y25pb"]
+_data = {
+&"RESET": SubResource("Animation_h538p"),
+&"floating": SubResource("Animation_fgv24")
+}
+
+[node name="level_selector" type="Control" unique_id=1265892199]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sn3u0")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1676314061]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0.8593544, 0.96468645, 1)
+
+[node name="Ground" type="TileMapLayer" parent="." unique_id=631667238]
+scale = Vector2(3.4790905, 3.465495)
+tile_map_data = PackedByteArray("AAALAAwAAAAEAAAAAAAMAAwAAAAEAAAAAAANAAwAAAAEAAAAAAAOAAwAAAAEAAAAAAAPAAsAAAAEAAAAAAAQAAsAAAAEAAAAAAARAAsAAAAEAAAAAAASAAsAAAAEAAAAAAATAAsAAAAEAAAAAAAUAAsAAAAEAAAAAAAVAAsAAAAEAAAAAAAWAAsAAAAEAAAAAAAPAAwAAAAEAAEAAAAQAAwAAAAEAAEAAAARAAwAAAAEAAEAAAASAAwAAAAEAAEAAAATAAwAAAAEAAEAAAAUAAwAAAAEAAEAAAAVAAwAAAAEAAEAAAAWAAwAAAAEAAEAAAAAAAwAAAAHAAkAAAABAAwAAAAHAAkAAAACAAwAAAAHAAkAAAADAAwAAAAHAAkAAAAEAAwAAAAHAAkAAAAFAAwAAAAHAAkAAAAGAAwAAAAHAAkAAAAHAAwAAAAHAAkAAAAIAAwAAAAHAAkAAAAJAAwAAAAHAAkAAAAKAAwAAAAHAAkAAAAVAAoAAAAFAAYAAAAMAAsAAAAFAAUAAAAMAAoAAAAFAAMAAAATAAoAAAAEAAgAAAA=")
+tile_set = SubResource("TileSet_y25pb")
+
+[node name="level_button_1" type="Button" parent="." unique_id=1246550938]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 144.0
+offset_right = 424.0
+offset_bottom = 208.0
+theme_override_constants/h_separation = 16
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_2db0o")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
+text = "LEVEL 1"
+icon = ExtResource("2_sn3u0")
+alignment = 0
+expand_icon = true
+
+[node name="level_button_2" type="Button" parent="." unique_id=951675835]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 232.0
+offset_right = 424.0
+offset_bottom = 296.0
+theme_override_constants/h_separation = 16
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_2db0o")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
+text = "LEVEL 2"
+icon = ExtResource("2_sn3u0")
+alignment = 0
+expand_icon = true
+
+[node name="level_button_3" type="Button" parent="." unique_id=1637832926]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 320.0
+offset_right = 424.0
+offset_bottom = 384.0
+theme_override_constants/h_separation = 16
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_2db0o")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
+text = "LEVEL 3"
+icon = ExtResource("2_sn3u0")
+alignment = 0
+expand_icon = true
+
+[node name="level_button_4" type="Button" parent="." unique_id=1943511660]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 408.0
+offset_right = 424.0
+offset_bottom = 472.0
+theme_override_constants/h_separation = 16
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_2db0o")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
+text = "LEVEL 4"
+icon = ExtResource("2_sn3u0")
+alignment = 0
+expand_icon = true
+
+[node name="level_button_5" type="Button" parent="." unique_id=351850241]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 488.0
+offset_right = 424.0
+offset_bottom = 552.0
+theme_override_constants/h_separation = 16
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_2db0o")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
+text = "LEVEL 5"
+icon = ExtResource("2_sn3u0")
+alignment = 0
+expand_icon = true
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=2053973987]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 64.0
+offset_right = 592.0
+offset_bottom = 128.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.5372549)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/normal_font = ExtResource("1_2db0o")
+theme_override_font_sizes/normal_font_size = 26
+text = "SELECT LEVEL"
+
+[node name="Counter" type="RichTextLabel" parent="." unique_id=859614281]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 232.0
+offset_right = 1168.0
+offset_bottom = 296.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.5372549)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/bold_font = ExtResource("1_2db0o")
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 27
+bbcode_enabled = true
+text = "[b]0[/b] of [b]5[/b] completed"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Explanation" type="RichTextLabel" parent="." unique_id=1242570251]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 64.0
+offset_right = 1168.0
+offset_bottom = 248.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.5372549)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/normal_font = ExtResource("6_7d84g")
+theme_override_font_sizes/normal_font_size = 26
+text = "Complete all 5 levels to collect all pieces of a blender that helps you mix the best juice!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="." unique_id=1365783097]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 632.0
+offset_right = 424.0
+offset_bottom = 680.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_h538p")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fgv24")
+text = "Back"
+icon = ExtResource("3_3o3bh")
+alignment = 0
+expand_icon = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1702779109]
+layout_mode = 0
+offset_left = 831.99994
+offset_top = 312.0
+offset_right = 1046.6536
+offset_bottom = 526.6537
+rotation = 0.2617994
+texture = ExtResource("8_h538p")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="TextureRect" unique_id=1147124454]
+libraries/ = SubResource("AnimationLibrary_y25pb")
+autoplay = &"floating"
+
+[connection signal="pressed" from="level_button_1" to="." method="_on_level_button_1_pressed"]
+[connection signal="pressed" from="level_button_2" to="." method="_on_level_button_2_pressed"]
+[connection signal="pressed" from="level_button_3" to="." method="_on_level_button_3_pressed"]
+[connection signal="pressed" from="level_button_4" to="." method="_on_level_button_4_pressed"]
+[connection signal="pressed" from="level_button_5" to="." method="_on_level_button_5_pressed"]
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

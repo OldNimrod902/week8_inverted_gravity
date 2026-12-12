@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 
 
 func _on_play_button_pressed() -> void:
-	pass
+	get_tree().change_scene_to_file("res://level_selector.tscn")
 
 
 func _on_tutorial_button_pressed() -> void:
