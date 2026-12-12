@@ -3,6 +3,7 @@ extends Node2D
 @onready var UI_quest_title: RichTextLabel = $level_ui/Quest_title
 @onready var UI_quest_text: RichTextLabel = $level_ui/Quest_text
 @onready var UI_death_message = $level_ui/DeadText
+@onready var UI_completion_message = $level_ui/LevelComplete
 @onready var player = $player
 @onready var death_sound = $DeathSound
 
@@ -41,3 +42,8 @@ func reset_level():
 	player.position = player.starting_position
 	Global.current_gravity_changes = starter_gravity_changes
 	Global.current_item = 0
+
+func _on_entered_level_complete_area() -> void:
+	UI_completion_message.show()
+	await wait(3)
+	get_tree().change_scene_to_file("res://main_menu.tscn")
