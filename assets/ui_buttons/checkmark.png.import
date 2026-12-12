@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwb4eyw1wnus2"
-path="res://.godot/imported/Levels.png-858a218c87bef8931f47c53145176fff.ctex"
+uid="uid://kabsvftwmllk"
+path="res://.godot/imported/checkmark.png-f678c5975de5afc471755588d872e9c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ui_buttons/Levels.png"
-dest_files=["res://.godot/imported/Levels.png-858a218c87bef8931f47c53145176fff.ctex"]
+source_file="res://assets/ui_buttons/checkmark.png"
+dest_files=["res://.godot/imported/checkmark.png-f678c5975de5afc471755588d872e9c2.ctex"]
 
 [params]
 

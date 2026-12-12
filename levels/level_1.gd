@@ -22,7 +22,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	UI_quest_title.text = "LEVEL ONE"
-	UI_quest_text.text = "Leap your way across these mighty islands, but make sure you always have Enough Gravity Changers"
+	UI_quest_text.text = "Leap your way across these mighty islands, but make sure you always have enough Gravity Changers"
 	if Input.is_action_just_pressed("gravity_change") and Global.canReverseGravity:
 		Global.current_gravity_changes -= 1
 	if Global.current_gravity_changes == 0:
@@ -50,5 +50,6 @@ func reset_level():
 
 func _on_entered_level_complete_area() -> void:
 	UI_completion_message.show()
+	Global.completed_levels[0] = 1
 	await wait(3)
 	get_tree().change_scene_to_file("res://level_selector.tscn")
