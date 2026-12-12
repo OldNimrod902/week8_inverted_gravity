@@ -6,13 +6,16 @@ extends Node2D
 @onready var player = $player
 @onready var death_sound = $DeathSound
 
-# Called when the node enters the scene tree for the first time.
+signal reset_pickups
+var starter_gravity_changes
+
 func _ready() -> void:
 	Global.max_gravity_change = 10
-	Global.current_gravity_changes = 10
+	starter_gravity_changes = 10
+	Global.current_gravity_changes = starter_gravity_changes
 	Global.canReverseGravity = true
+	
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	UI_quest_title.text = "TUTORIAL"
 	UI_quest_text.text = "Follow the tutorial and complete the level!"
@@ -23,13 +26,18 @@ func _process(delta: float) -> void:
 	else:
 		Global.canReverseGravity = true
 
-
 func _on_fallen_out() -> void:
 	UI_death_message.show()
-	player.position = player.starting_position
 	death_sound.play()
+	reset_level()
 	await wait(3)
 	UI_death_message.hide()
 	
 func wait(seconds: float) -> void:
 	await get_tree().create_timer(seconds).timeout
+
+func reset_level():
+	emit_signal("reset_pickups")
+	player.position = player.starting_position
+	Global.current_gravity_changes = starter_gravity_changes
+	Global.current_item = 0

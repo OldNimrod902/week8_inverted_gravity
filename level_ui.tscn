@@ -160,3 +160,22 @@ text = "[b]YOU DIED![/b]
 Let's try this one more time!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="LevelComplete" type="RichTextLabel" parent="." unique_id=1392846639]
+visible = false
+offset_left = 256.0
+offset_top = 256.0
+offset_right = 1024.0
+offset_bottom = 456.0
+theme_override_colors/default_color = Color(0, 0.630357, 0.27821288, 1)
+theme_override_colors/font_shadow_color = Color(0.2534756, 0.12854016, 0.16028413, 1)
+theme_override_constants/paragraph_separation = 15
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/bold_font = ExtResource("1_ktgpk")
+theme_override_font_sizes/normal_font_size = 19
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+text = "[b]LEVEL COMPLETE![/b]"
+horizontal_alignment = 1
+vertical_alignment = 1

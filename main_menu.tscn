@@ -224,6 +224,22 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_qe12f")
 sources/1 = SubResource("TileSetAtlasSource_8qtwp")
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dy7ct"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.00023699582, 0.058278754, 0.30789033, 1)
+border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0o4t1"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
+corner_detail = 5
+
 [node name="Control" type="Control" unique_id=222969294]
 layout_mode = 3
 anchors_preset = 15
@@ -254,6 +270,8 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_06t4h")
 theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "PLAY"
 icon = ExtResource("5_nlkkf")
 alignment = 0
@@ -261,14 +279,16 @@ expand_icon = true
 
 [node name="SettingsButton" type="Button" parent="." unique_id=694021842]
 layout_mode = 0
-offset_left = 368.0
+offset_left = 360.0
 offset_top = 440.0
-offset_right = 576.0
+offset_right = 568.0
 offset_bottom = 488.0
 theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Settings"
 icon = ExtResource("6_8qtwp")
 alignment = 0
@@ -284,6 +304,8 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Tutorial"
 icon = ExtResource("7_dy7ct")
 alignment = 0
@@ -291,14 +313,16 @@ expand_icon = true
 
 [node name="CloseButton" type="Button" parent="." unique_id=1058272551]
 layout_mode = 0
-offset_left = 368.0
+offset_left = 360.0
 offset_top = 552.0
-offset_right = 576.0
+offset_right = 568.0
 offset_bottom = 600.0
 theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Close"
 icon = ExtResource("7_0o4t1")
 alignment = 0
@@ -306,14 +330,16 @@ expand_icon = true
 
 [node name="CreditsButton" type="Button" parent="." unique_id=550478427]
 layout_mode = 0
-offset_left = 368.0
+offset_left = 360.0
 offset_top = 496.0
-offset_right = 576.0
+offset_right = 568.0
 offset_bottom = 544.0
 theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Credits"
 icon = ExtResource("7_dy7ct")
 alignment = 0
@@ -339,3 +365,4 @@ texture = ExtResource("3_fu7sn")
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="TutorialButton" to="." method="_on_tutorial_button_pressed"]
+[connection signal="pressed" from="CloseButton" to="." method="_on_close_button_pressed"]

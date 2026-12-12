@@ -1,21 +1,21 @@
 [gd_scene format=4 uid="uid://bn1g6uxmgfg1q"]
 
-[ext_resource type="Script" uid="uid://cvcipqfkv277i" path="res://levels/level_1.gd" id="1_l53as"]
-[ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_vn7o3"]
-[ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_jirdo"]
-[ext_resource type="PackedScene" uid="uid://swdtk1t7oorh" path="res://player.tscn" id="3_bt44k"]
-[ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="4_btoec"]
-[ext_resource type="FontFile" uid="uid://du4nrfnwhar28" path="res://assets/fonts/PixelOperator8.ttf" id="4_n46q3"]
-[ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="5_btoec"]
-[ext_resource type="PackedScene" uid="uid://d2gheu4q80fv4" path="res://level_ui.tscn" id="7_gwceb"]
-[ext_resource type="PackedScene" uid="uid://dso3elrn4vp70" path="res://items/fruit_orange.tscn" id="9_3sk1a"]
-[ext_resource type="PackedScene" uid="uid://g274v6d32iim" path="res://items/fruit_green.tscn" id="10_5ot28"]
-[ext_resource type="PackedScene" uid="uid://5cx3cg08sctb" path="res://items/fruit_epic.tscn" id="11_aerfg"]
-[ext_resource type="Script" uid="uid://kax1kop3ne2k" path="res://levels/too_far_boxes.gd" id="12_aerfg"]
-[ext_resource type="AudioStream" uid="uid://5wiwh4k6728r" path="res://assets/sounds/hurt.wav" id="13_nmsli"]
+[ext_resource type="Script" uid="uid://cvcipqfkv277i" path="res://levels/tutorial_level.gd" id="1_3gl33"]
+[ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_bvi2h"]
+[ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="3_2dtan"]
+[ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="4_0uau3"]
+[ext_resource type="PackedScene" uid="uid://swdtk1t7oorh" path="res://player.tscn" id="5_rfm7h"]
+[ext_resource type="FontFile" uid="uid://du4nrfnwhar28" path="res://assets/fonts/PixelOperator8.ttf" id="6_16x8o"]
+[ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="7_ylsy7"]
+[ext_resource type="PackedScene" uid="uid://d2gheu4q80fv4" path="res://level_ui.tscn" id="8_k6dx1"]
+[ext_resource type="PackedScene" uid="uid://dso3elrn4vp70" path="res://items/fruit_orange.tscn" id="9_6ofqs"]
+[ext_resource type="PackedScene" uid="uid://g274v6d32iim" path="res://items/fruit_green.tscn" id="10_40nky"]
+[ext_resource type="PackedScene" uid="uid://5cx3cg08sctb" path="res://items/fruit_epic.tscn" id="11_xgrlo"]
+[ext_resource type="Script" uid="uid://kax1kop3ne2k" path="res://levels/too_far_boxes.gd" id="12_f55a4"]
+[ext_resource type="AudioStream" uid="uid://5wiwh4k6728r" path="res://assets/sounds/hurt.wav" id="13_pvf62"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jirdo"]
-texture = ExtResource("1_vn7o3")
+texture = ExtResource("2_bvi2h")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 1:0/0 = 0
@@ -185,7 +185,7 @@ texture = ExtResource("1_vn7o3")
 11:10/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bt44k"]
-texture = ExtResource("2_jirdo")
+texture = ExtResource("3_2dtan")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:0/0/physics_layer_0/polygon_0/one_way = true
@@ -231,8 +231,8 @@ sources/1 = SubResource("TileSetAtlasSource_bt44k")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x1h7o"]
 size = Vector2(5824, 138)
 
-[node name="level_1" type="Node2D" unique_id=364794840]
-script = ExtResource("1_l53as")
+[node name="tutorial_level" type="Node2D" unique_id=364794840]
+script = ExtResource("1_3gl33")
 
 [node name="Background" type="TileMapLayer" parent="." unique_id=481545316]
 scale = Vector2(3.4790905, 3.465495)
@@ -253,9 +253,9 @@ drag_left_margin = 0.88
 drag_top_margin = 1.0
 drag_right_margin = 0.5
 drag_bottom_margin = 1.0
-script = ExtResource("4_btoec")
+script = ExtResource("4_0uau3")
 
-[node name="player" parent="." unique_id=33604250 instance=ExtResource("3_bt44k")]
+[node name="player" parent="." unique_id=33604250 instance=ExtResource("5_rfm7h")]
 position = Vector2(48, 496)
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1311627909]
@@ -264,8 +264,8 @@ offset_top = 312.0
 offset_right = 1795.0
 offset_bottom = 448.0
 theme_override_constants/line_separation = 10
-theme_override_fonts/normal_font = ExtResource("4_n46q3")
-theme_override_fonts/bold_font = ExtResource("5_btoec")
+theme_override_fonts/normal_font = ExtResource("6_16x8o")
+theme_override_fonts/bold_font = ExtResource("7_ylsy7")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
 text = " [bgcolor=#383838][b]SHIFT[/b][/bgcolor] use Gravity Changer"
@@ -278,8 +278,8 @@ offset_top = 135.0
 offset_right = 2367.0
 offset_bottom = 300.0
 theme_override_constants/line_separation = 10
-theme_override_fonts/normal_font = ExtResource("4_n46q3")
-theme_override_fonts/bold_font = ExtResource("5_btoec")
+theme_override_fonts/normal_font = ExtResource("6_16x8o")
+theme_override_fonts/bold_font = ExtResource("7_ylsy7")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
 text = "Collect fruits to gain Gravity Changers
@@ -293,8 +293,8 @@ offset_top = 284.0
 offset_right = 5618.0
 offset_bottom = 449.0
 theme_override_constants/line_separation = 10
-theme_override_fonts/normal_font = ExtResource("4_n46q3")
-theme_override_fonts/bold_font = ExtResource("5_btoec")
+theme_override_fonts/normal_font = ExtResource("6_16x8o")
+theme_override_fonts/bold_font = ExtResource("7_ylsy7")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
 text = "Why is yo screen so wide?"
@@ -307,8 +307,8 @@ offset_top = 480.0
 offset_right = 744.0
 offset_bottom = 616.0
 theme_override_constants/line_separation = 10
-theme_override_fonts/normal_font = ExtResource("4_n46q3")
-theme_override_fonts/bold_font = ExtResource("5_btoec")
+theme_override_fonts/normal_font = ExtResource("6_16x8o")
+theme_override_fonts/bold_font = ExtResource("7_ylsy7")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
 text = "[bgcolor=#383838][b]SPACE[/b][/bgcolor] jump"
@@ -321,27 +321,27 @@ offset_top = 164.0
 offset_right = 456.0
 offset_bottom = 300.0
 theme_override_constants/line_separation = 10
-theme_override_fonts/normal_font = ExtResource("4_n46q3")
-theme_override_fonts/bold_font = ExtResource("5_btoec")
+theme_override_fonts/normal_font = ExtResource("6_16x8o")
+theme_override_fonts/bold_font = ExtResource("7_ylsy7")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
 text = "Use [bgcolor=#383838][b]A[/b][/bgcolor] / [bgcolor=#383838][b]<[/b][/bgcolor] and [bgcolor=#383838][b]D[/b][/bgcolor] / [bgcolor=#383838][b]>[/b][/bgcolor] to walk"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="level_ui" parent="." unique_id=1968522425 instance=ExtResource("7_gwceb")]
+[node name="level_ui" parent="." unique_id=1968522425 instance=ExtResource("8_k6dx1")]
 
-[node name="fruit_orange" parent="." unique_id=948848207 instance=ExtResource("9_3sk1a")]
+[node name="fruit_orange" parent="." unique_id=948848207 instance=ExtResource("9_6ofqs")]
 position = Vector2(2499, 448)
 
-[node name="fruit_green" parent="." unique_id=1879173083 instance=ExtResource("10_5ot28")]
+[node name="fruit_green" parent="." unique_id=1879173083 instance=ExtResource("10_40nky")]
 position = Vector2(2724, 176)
 
-[node name="fruit_epic" parent="." unique_id=409612540 instance=ExtResource("11_aerfg")]
+[node name="fruit_epic" parent="." unique_id=409612540 instance=ExtResource("11_xgrlo")]
 position = Vector2(3614, 380)
 
 [node name="TooFarBoxes" type="Area2D" parent="." unique_id=595732323]
-script = ExtResource("12_aerfg")
+script = ExtResource("12_f55a4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TooFarBoxes" unique_id=1214466047]
 position = Vector2(2912, -337)
@@ -352,6 +352,9 @@ position = Vector2(2912, 1144)
 shape = SubResource("RectangleShape2D_x1h7o")
 
 [node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=1359439988]
-stream = ExtResource("13_nmsli")
+stream = ExtResource("13_pvf62")
 
+[connection signal="reset_pickups" from="." to="fruit_orange" method="_on_reset_pickups"]
+[connection signal="reset_pickups" from="." to="fruit_green" method="_on_reset_pickups"]
+[connection signal="reset_pickups" from="." to="fruit_epic" method="_on_reset_pickups"]
 [connection signal="fallen_out" from="TooFarBoxes" to="." method="_on_fallen_out"]

@@ -12,3 +12,7 @@ func _process(delta: float) -> void:
 		if self.visible and Global.current_item == 0:
 			self.hide()
 			Global.current_item = 4
+
+
+func _on_reset_pickups() -> void:
+	self.show()
