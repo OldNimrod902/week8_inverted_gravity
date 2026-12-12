@@ -5,6 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_glbon"]
 [ext_resource type="Texture2D" uid="uid://d344kqldlbekf" path="res://assets/logo.png" id="3_fu7sn"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="3_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://ppv3kixaqfxi" path="res://assets/ui_buttons/Play.png" id="5_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://cafa60bp7n7xk" path="res://assets/ui_buttons/Settings.png" id="6_8qtwp"]
+[ext_resource type="Texture2D" uid="uid://cwfdb87sns02n" path="res://assets/ui_buttons/Close.png" id="7_0o4t1"]
+[ext_resource type="Texture2D" uid="uid://chwo4cpmvs70f" path="res://assets/ui_buttons/Achievements.png" id="7_dy7ct"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qe12f"]
 texture = ExtResource("2_glbon")
@@ -229,7 +233,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_7vrkn")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=367432684]
+[node name="Background" type="ColorRect" parent="." unique_id=367432684]
 layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
@@ -242,43 +246,89 @@ tile_set = SubResource("TileSet_dy7ct")
 
 [node name="PlayButton" type="Button" parent="." unique_id=304110416]
 layout_mode = 0
-offset_left = 128.0
-offset_top = 512.0
-offset_right = 384.0
-offset_bottom = 576.0
+offset_left = 144.0
+offset_top = 440.0
+offset_right = 352.0
+offset_bottom = 544.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_06t4h")
 theme_override_font_sizes/font_size = 22
-text = "PLAY
-"
+text = "PLAY"
+icon = ExtResource("5_nlkkf")
+alignment = 0
+expand_icon = true
 
 [node name="SettingsButton" type="Button" parent="." unique_id=694021842]
 layout_mode = 0
-offset_left = 400.0
-offset_top = 512.0
+offset_left = 368.0
+offset_top = 440.0
 offset_right = 576.0
-offset_bottom = 576.0
+offset_bottom = 488.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
 text = "Settings"
+icon = ExtResource("6_8qtwp")
+alignment = 0
+expand_icon = true
 
-[node name="CreditsBetting" type="Button" parent="." unique_id=550478427]
+[node name="TutorialButton" type="Button" parent="." unique_id=924328165]
 layout_mode = 0
-offset_left = 592.0
-offset_top = 512.0
-offset_right = 768.0
-offset_bottom = 576.0
+offset_left = 144.0
+offset_top = 552.0
+offset_right = 352.0
+offset_bottom = 600.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 20
+text = "Tutorial"
+icon = ExtResource("7_dy7ct")
+alignment = 0
+expand_icon = true
+
+[node name="CloseButton" type="Button" parent="." unique_id=1058272551]
+layout_mode = 0
+offset_left = 368.0
+offset_top = 552.0
+offset_right = 576.0
+offset_bottom = 600.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 20
+text = "Close"
+icon = ExtResource("7_0o4t1")
+alignment = 0
+expand_icon = true
+
+[node name="CreditsButton" type="Button" parent="." unique_id=550478427]
+layout_mode = 0
+offset_left = 368.0
+offset_top = 496.0
+offset_right = 576.0
+offset_bottom = 544.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
 text = "Credits"
+icon = ExtResource("7_dy7ct")
+alignment = 0
+expand_icon = true
 
-[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1850364218]
+[node name="Footnote" type="RichTextLabel" parent="." unique_id=1850364218]
 layout_mode = 0
-offset_left = 128.0
-offset_top = 640.0
+offset_left = 144.0
+offset_top = 632.0
 offset_right = 512.0
-offset_bottom = 704.0
+offset_bottom = 696.0
 theme_override_font_sizes/normal_font_size = 16
 text = "By Timoti902 for Terra"
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=1352413240]
+[node name="Logo" type="TextureRect" parent="." unique_id=1352413240]
 layout_mode = 0
 offset_left = 128.0
 offset_top = 128.0
@@ -288,3 +338,4 @@ scale = Vector2(0.6, 0.6)
 texture = ExtResource("3_fu7sn")
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="TutorialButton" to="." method="_on_tutorial_button_pressed"]

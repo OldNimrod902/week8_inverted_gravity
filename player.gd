@@ -4,8 +4,11 @@ extends CharacterBody2D
 
 const SPEED = 350.0
 const JUMP_VELOCITY = -500.0
-
+var starting_position : Vector2
 var gravity_modifier = 1
+
+func _ready() -> void:
+	starting_position = self.position
 
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():

@@ -4,6 +4,7 @@ extends CanvasLayer
 @onready var UI_reverse_number = $Reverse_bar/bar_number
 @onready var UI_reverse_bar = $Reverse_bar/bar_main_rect
 @onready var warning = $Reverse_bar/warning
+@onready var itemsound = $ItemUsed
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
@@ -31,6 +32,8 @@ func _process(delta: float) -> void:
 			Global.current_gravity_changes += 3
 
 	if Input.is_action_just_pressed("interact"):
+		if Global.current_item != 0:
+			itemsound.play()
 		Global.current_item = 0
 	
 	if Global.current_gravity_changes > Global.max_gravity_change:

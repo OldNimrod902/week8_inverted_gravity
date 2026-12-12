@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ddkdhue4c0rwa" path="res://level_ui.gd" id="1_41gx8"]
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_ktgpk"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_awnb2"]
+[ext_resource type="AudioStream" uid="uid://bpmhgjoo53u3j" path="res://assets/sounds/power_up.wav" id="4_eu2e1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_x1h7o"]
 atlas = ExtResource("2_awnb2")
@@ -38,19 +39,6 @@ theme_override_font_sizes/normal_font_size = 20
 text = "CURRENT QUEST"
 horizontal_alignment = 2
 vertical_alignment = 2
-
-[node name="Time_text" type="RichTextLabel" parent="." unique_id=1655887764]
-offset_left = 88.0
-offset_top = 44.0
-offset_right = 681.0
-offset_bottom = 106.0
-theme_override_constants/outline_size = 8
-theme_override_fonts/bold_font = ExtResource("1_ktgpk")
-theme_override_font_sizes/normal_font_size = 15
-theme_override_font_sizes/bold_font_size = 24
-bbcode_enabled = true
-text = "[b]00:00[/b] remaining"
-vertical_alignment = 1
 
 [node name="Reverse_bar" type="Control" parent="." unique_id=857385180]
 layout_mode = 3
@@ -149,3 +137,26 @@ theme_override_font_sizes/bold_font_size = 14
 bbcode_enabled = true
 text = "[bgcolor=#383838][b]E[/b][/bgcolor]"
 horizontal_alignment = 1
+
+[node name="ItemUsed" type="AudioStreamPlayer" parent="." unique_id=981852918]
+stream = ExtResource("4_eu2e1")
+
+[node name="DeadText" type="RichTextLabel" parent="." unique_id=535894755]
+visible = false
+offset_left = 256.0
+offset_top = 256.0
+offset_right = 1024.0
+offset_bottom = 456.0
+theme_override_colors/default_color = Color(0.97849756, 4.042983e-06, 1.1551381e-06, 1)
+theme_override_colors/font_shadow_color = Color(0.2534756, 0.12854016, 0.16028413, 1)
+theme_override_constants/paragraph_separation = 15
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/bold_font = ExtResource("1_ktgpk")
+theme_override_font_sizes/normal_font_size = 19
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+text = "[b]YOU DIED![/b]
+Let's try this one more time!"
+horizontal_alignment = 1
+vertical_alignment = 1

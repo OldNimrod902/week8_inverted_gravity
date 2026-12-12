@@ -2,8 +2,9 @@ extends Node2D
 
 @onready var UI_quest_title: RichTextLabel = $level_ui/Quest_title
 @onready var UI_quest_text: RichTextLabel = $level_ui/Quest_text
-@onready var UI_reverse_number: RichTextLabel = $level_ui/Reverse_bar/bar_number
-@onready var UI_reverse_bar = $level_ui/Reverse_bar/bar_main_rect
+@onready var UI_death_message = $level_ui/DeadText
+@onready var player = $player
+@onready var death_sound = $DeathSound
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -21,3 +22,14 @@ func _process(delta: float) -> void:
 		Global.canReverseGravity = false
 	else:
 		Global.canReverseGravity = true
+
+
+func _on_fallen_out() -> void:
+	UI_death_message.show()
+	player.position = player.starting_position
+	death_sound.play()
+	await wait(3)
+	UI_death_message.hide()
+	
+func wait(seconds: float) -> void:
+	await get_tree().create_timer(seconds).timeout
