@@ -35,3 +35,8 @@ func _physics_process(delta: float) -> void:
 	else:
 		animation.play("idle")
 	move_and_slide()
+
+func _on_change_gravity() -> void:
+	gravity_modifier = gravity_modifier * (-1)
+	up_direction = Vector2(0, -gravity_modifier)
+	animation.flip_v = !animation.flip_v

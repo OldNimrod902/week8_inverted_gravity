@@ -8,10 +8,13 @@ extends Node2D
 @onready var death_sound = $DeathSound
 
 signal reset_pickups
+signal change_gravity
 var starter_gravity_changes
+var starter_gravity
 
 func _ready() -> void:
 	Global.max_gravity_change = 10
+	starter_gravity = 1
 	starter_gravity_changes = 10
 	Global.current_gravity_changes = starter_gravity_changes
 	Global.canReverseGravity = true
@@ -42,6 +45,8 @@ func reset_level():
 	player.position = player.starting_position
 	Global.current_gravity_changes = starter_gravity_changes
 	Global.current_item = 0
+	if player.gravity_modifier != starter_gravity:
+		emit_signal("change_gravity")
 
 func _on_entered_level_complete_area() -> void:
 	UI_completion_message.show()

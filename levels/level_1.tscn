@@ -287,5 +287,6 @@ shape = SubResource("RectangleShape2D_7nvrk")
 [node name="fruit_orange" parent="." unique_id=948848207 instance=ExtResource("10_08mmt")]
 position = Vector2(6848, 488)
 
+[connection signal="change_gravity" from="." to="player" method="_on_change_gravity"]
 [connection signal="fallen_out" from="TooFarBoxes" to="." method="_on_fallen_out"]
 [connection signal="entered_level_complete_area" from="Level_complete_area" to="." method="_on_entered_level_complete_area"]

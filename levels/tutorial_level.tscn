@@ -367,6 +367,7 @@ script = ExtResource("14_bvi2h")
 position = Vector2(4096, 392)
 shape = SubResource("RectangleShape2D_b7bry")
 
+[connection signal="change_gravity" from="." to="player" method="_on_change_gravity"]
 [connection signal="reset_pickups" from="." to="fruit_orange" method="_on_reset_pickups"]
 [connection signal="reset_pickups" from="." to="fruit_green" method="_on_reset_pickups"]
 [connection signal="reset_pickups" from="." to="fruit_epic" method="_on_reset_pickups"]
