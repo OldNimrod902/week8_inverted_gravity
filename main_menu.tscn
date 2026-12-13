@@ -277,6 +277,23 @@ icon = ExtResource("5_nlkkf")
 alignment = 0
 expand_icon = true
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1963114218]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 440.0
+offset_right = 584.0
+offset_bottom = 488.0
+color = Color(0.6484881, 0.6484881, 0.6484881, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="ColorRect" unique_id=1363091765]
+layout_mode = 0
+offset_left = 16.0
+offset_right = 159.99997
+offset_bottom = 48.0
+theme_override_fonts/normal_font = ExtResource("1_06t4h")
+text = "COMING SOON"
+vertical_alignment = 1
+
 [node name="SettingsButton" type="Button" parent="." unique_id=694021842]
 layout_mode = 0
 offset_left = 360.0
