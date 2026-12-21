@@ -13,7 +13,11 @@ config_version=5
 config/name="inverted_gravity"
 run/main_scene="uid://cj16q7cqfw8j1"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.025199313, 0.13549536, 0.29257858, 1)
+boot_splash/stretch_mode=0
+boot_splash/image="uid://bgfky4irfaq4k"
+config/icon="uid://bqek5m03723dt"
+boot_splash/minimum_display_time=1000
 
 [autoload]
 
