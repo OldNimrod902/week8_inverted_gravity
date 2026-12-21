@@ -7,7 +7,7 @@ extends Control
 @onready var check_5 = $level_button_5/checkmark
 @onready var counter_text = $Counter
 var completed_levels_sum = 0
-# Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
 	if Global.completed_levels[0] == 1:
 		check_1.show()

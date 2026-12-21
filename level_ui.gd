@@ -6,11 +6,10 @@ extends CanvasLayer
 @onready var warning = $Reverse_bar/warning
 @onready var itemsound = $ItemUsed
 @onready var pause_menu = $PauseMenu
-# Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
 	pass
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	var atlas := inventory_item.texture as AtlasTexture
 	if Global.current_item == 0:
