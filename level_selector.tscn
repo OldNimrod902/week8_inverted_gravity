@@ -531,24 +531,6 @@ texture = ExtResource("8_h538p")
 libraries/ = SubResource("AnimationLibrary_y25pb")
 autoplay = &"floating"
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=562298016]
-layout_mode = 0
-offset_left = 440.0
-offset_top = 408.0
-offset_right = 448.0
-offset_bottom = 552.0
-color = Color(0.6484881, 0.6484881, 0.6484881, 1)
-
-[node name="RichTextLabel" type="RichTextLabel" parent="ColorRect" unique_id=469535499]
-layout_mode = 0
-offset_left = 16.0
-offset_top = 144.0
-offset_right = 159.99997
-offset_bottom = 200.0
-rotation = -1.5707964
-theme_override_fonts/normal_font = ExtResource("1_2db0o")
-text = "COMING SOON"
-
 [connection signal="pressed" from="level_button_1" to="." method="_on_level_button_1_pressed"]
 [connection signal="pressed" from="level_button_2" to="." method="_on_level_button_2_pressed"]
 [connection signal="pressed" from="level_button_3" to="." method="_on_level_button_3_pressed"]

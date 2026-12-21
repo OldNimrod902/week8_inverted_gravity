@@ -5,6 +5,7 @@ extends CanvasLayer
 @onready var UI_reverse_bar = $Reverse_bar/bar_main_rect
 @onready var warning = $Reverse_bar/warning
 @onready var itemsound = $ItemUsed
+@onready var pause_menu = $PauseMenu
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
@@ -43,6 +44,28 @@ func _process(delta: float) -> void:
 		warning.show()
 	else:
 		warning.hide()
+
+	if Input.is_action_just_pressed("pause"):
+		if get_tree().paused:
+			get_tree().paused = false
+			pause_menu.hide()
+		else:
+			get_tree().paused = true
+			pause_menu.show()
 	
 	UI_reverse_number.text = str(Global.current_gravity_changes) + "[i] max " + str(Global.max_gravity_change) 
 	UI_reverse_bar.size.x = 342.0 * (float(Global.current_gravity_changes) / Global.max_gravity_change)
+
+
+func _on_resume_button_pressed() -> void:
+	get_tree().paused = false
+	pause_menu.hide()
+
+
+func _on_restart_button_pressed() -> void:
+	get_tree().paused = false
+	get_tree().reload_current_scene()
+
+func _on_exit_button_pressed() -> void:
+	get_tree().paused = false
+	get_tree().change_scene_to_file("res://main_menu.tscn")

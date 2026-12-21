@@ -4,10 +4,29 @@
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_ktgpk"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_awnb2"]
 [ext_resource type="AudioStream" uid="uid://bpmhgjoo53u3j" path="res://assets/sounds/power_up.wav" id="4_eu2e1"]
+[ext_resource type="Texture2D" uid="uid://ppv3kixaqfxi" path="res://assets/ui_buttons/Play.png" id="5_1aqf8"]
+[ext_resource type="Texture2D" uid="uid://c7n3qg51bm4ge" path="res://assets/ui_buttons/Restart.png" id="6_dyonq"]
+[ext_resource type="Texture2D" uid="uid://cwfdb87sns02n" path="res://assets/ui_buttons/Close.png" id="7_5iohf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_x1h7o"]
 atlas = ExtResource("2_awnb2")
 region = Rect2(0, 112, 16, 16)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2bs4n"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.00023699582, 0.058278754, 0.30789033, 1)
+border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dyonq"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
+corner_detail = 5
 
 [node name="level_ui" type="CanvasLayer" unique_id=1968522425]
 script = ExtResource("1_41gx8")
@@ -123,6 +142,27 @@ offset_right = 56.0
 offset_bottom = 40.0
 texture = SubResource("AtlasTexture_x1h7o")
 
+[node name="inventory2" type="ColorRect" parent="." unique_id=1130212715]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 120.0
+offset_bottom = 120.0
+color = Color(0, 0.18039216, 0.34509805, 1)
+
+[node name="ColorRect" type="ColorRect" parent="inventory2" unique_id=2013825215]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 24.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="inventory2" unique_id=423599499]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 40.0
+
 [node name="keybind_inventory" type="RichTextLabel" parent="." unique_id=496506230]
 clip_contents = false
 offset_left = 456.0
@@ -136,6 +176,21 @@ theme_override_font_sizes/normal_font_size = 16
 theme_override_font_sizes/bold_font_size = 14
 bbcode_enabled = true
 text = "[bgcolor=#383838][b]E[/b][/bgcolor]"
+horizontal_alignment = 1
+
+[node name="keybind_inventory2" type="RichTextLabel" parent="." unique_id=346859088]
+clip_contents = false
+offset_left = 64.0
+offset_top = 114.0
+offset_right = 120.0
+offset_bottom = 139.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6666667)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/normal_font_size = 16
+theme_override_font_sizes/bold_font_size = 14
+bbcode_enabled = true
+text = "[bgcolor=#383838][b]TAB[/b][/bgcolor]"
 horizontal_alignment = 1
 
 [node name="ItemUsed" type="AudioStreamPlayer" parent="." unique_id=981852918]
@@ -179,3 +234,99 @@ bbcode_enabled = true
 text = "[b]LEVEL COMPLETE![/b]"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="PauseMenu" type="Control" parent="." unique_id=152423635]
+process_mode = 3
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_left = 384.0
+offset_top = 224.0
+offset_right = 896.0
+offset_bottom = 480.0
+
+[node name="background_dark" type="ColorRect" parent="PauseMenu" unique_id=589412799]
+layout_mode = 0
+offset_left = -2088.0
+offset_top = -1120.0
+offset_right = 2648.0
+offset_bottom = 1280.0
+color = Color(0, 0, 0, 0.50980395)
+
+[node name="background" type="ColorRect" parent="PauseMenu" unique_id=1514514965]
+layout_mode = 0
+offset_right = 512.0
+offset_bottom = 328.0
+color = Color(0, 0.18083332, 0.35, 0.87058824)
+
+[node name="title" type="RichTextLabel" parent="PauseMenu" unique_id=1301642885]
+layout_mode = 0
+offset_top = 16.0
+offset_right = 512.0
+offset_bottom = 66.0
+theme_override_colors/default_color = Color(0.5225, 0.7291249, 0.95, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.69411767)
+theme_override_constants/shadow_outline_size = 0
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/normal_font = ExtResource("1_ktgpk")
+theme_override_font_sizes/normal_font_size = 20
+text = "PAUSED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PauseMenu" unique_id=166697387]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 88.0
+offset_right = 488.0
+offset_bottom = 144.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_ktgpk")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_2bs4n")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dyonq")
+text = "RESUME"
+icon = ExtResource("5_1aqf8")
+alignment = 0
+expand_icon = true
+
+[node name="RestartButton" type="Button" parent="PauseMenu" unique_id=1387379410]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 168.0
+offset_right = 488.0
+offset_bottom = 224.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_ktgpk")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_2bs4n")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dyonq")
+text = "RESTART"
+icon = ExtResource("6_dyonq")
+alignment = 0
+expand_icon = true
+
+[node name="ExitButton" type="Button" parent="PauseMenu" unique_id=556822828]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 248.0
+offset_right = 488.0
+offset_bottom = 304.0
+theme_override_colors/font_color = Color(0.89411765, 0.2901961, 0.2901961, 1)
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_ktgpk")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_2bs4n")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dyonq")
+text = "RETURN TO MAIN MENU"
+icon = ExtResource("7_5iohf")
+alignment = 0
+expand_icon = true
+
+[connection signal="pressed" from="PauseMenu/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="PauseMenu/RestartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="PauseMenu/ExitButton" to="." method="_on_exit_button_pressed"]
