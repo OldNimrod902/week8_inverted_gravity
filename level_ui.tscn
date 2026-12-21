@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ddkdhue4c0rwa" path="res://level_ui.gd" id="1_41gx8"]
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_ktgpk"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_awnb2"]
+[ext_resource type="Texture2D" uid="uid://c0sqqja4q7grd" path="res://assets/ui_buttons/Pause.png" id="4_5iohf"]
 [ext_resource type="AudioStream" uid="uid://bpmhgjoo53u3j" path="res://assets/sounds/power_up.wav" id="4_eu2e1"]
 [ext_resource type="Texture2D" uid="uid://ppv3kixaqfxi" path="res://assets/ui_buttons/Play.png" id="5_1aqf8"]
 [ext_resource type="Texture2D" uid="uid://c7n3qg51bm4ge" path="res://assets/ui_buttons/Restart.png" id="6_dyonq"]
@@ -11,6 +12,22 @@
 [sub_resource type="AtlasTexture" id="AtlasTexture_x1h7o"]
 atlas = ExtResource("2_awnb2")
 region = Rect2(0, 112, 16, 16)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b67kf"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.003921569, 0.18431373, 0.34901962, 1)
+border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bou4g"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
+corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2bs4n"]
 content_margin_left = 4.0
@@ -142,33 +159,12 @@ offset_right = 56.0
 offset_bottom = 40.0
 texture = SubResource("AtlasTexture_x1h7o")
 
-[node name="inventory2" type="ColorRect" parent="." unique_id=1130212715]
-offset_left = 64.0
-offset_top = 64.0
-offset_right = 120.0
-offset_bottom = 120.0
-color = Color(0, 0.18039216, 0.34509805, 1)
-
-[node name="ColorRect" type="ColorRect" parent="inventory2" unique_id=2013825215]
-layout_mode = 0
-offset_left = 16.0
-offset_top = 8.0
-offset_right = 24.0
-offset_bottom = 40.0
-
-[node name="ColorRect2" type="ColorRect" parent="inventory2" unique_id=423599499]
-layout_mode = 0
-offset_left = 32.0
-offset_top = 8.0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="keybind_inventory" type="RichTextLabel" parent="." unique_id=496506230]
+[node name="keybind_inventory" type="RichTextLabel" parent="inventory" unique_id=496506230]
 clip_contents = false
-offset_left = 456.0
-offset_top = 679.0
-offset_right = 512.0
-offset_bottom = 704.0
+layout_mode = 0
+offset_top = 47.0
+offset_right = 56.0
+offset_bottom = 72.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6666667)
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_offset_y = 1
@@ -178,12 +174,28 @@ bbcode_enabled = true
 text = "[bgcolor=#383838][b]E[/b][/bgcolor]"
 horizontal_alignment = 1
 
-[node name="keybind_inventory2" type="RichTextLabel" parent="." unique_id=346859088]
-clip_contents = false
+[node name="PauseButton" type="Button" parent="." unique_id=1669343551]
 offset_left = 64.0
-offset_top = 114.0
+offset_top = 64.0
 offset_right = 120.0
-offset_bottom = 139.0
+offset_bottom = 120.0
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = ExtResource("1_ktgpk")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_b67kf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_bou4g")
+icon = ExtResource("4_5iohf")
+alignment = 0
+icon_alignment = 1
+expand_icon = true
+
+[node name="keybind_pause" type="RichTextLabel" parent="PauseButton" unique_id=346859088]
+clip_contents = false
+layout_mode = 0
+offset_top = 56.0
+offset_right = 56.0
+offset_bottom = 81.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6666667)
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_offset_y = 1
@@ -327,6 +339,7 @@ icon = ExtResource("7_5iohf")
 alignment = 0
 expand_icon = true
 
+[connection signal="pressed" from="PauseButton" to="." method="_on_pause_button_pressed"]
 [connection signal="pressed" from="PauseMenu/ResumeButton" to="." method="_on_resume_button_pressed"]
 [connection signal="pressed" from="PauseMenu/RestartButton" to="." method="_on_restart_button_pressed"]
 [connection signal="pressed" from="PauseMenu/ExitButton" to="." method="_on_exit_button_pressed"]
