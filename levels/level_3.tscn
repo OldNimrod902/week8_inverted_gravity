@@ -279,7 +279,7 @@ drag_bottom_margin = 1.0
 script = ExtResource("3_lsnkt")
 
 [node name="player" parent="." unique_id=33604250 instance=ExtResource("4_wj73x")]
-position = Vector2(184, 328)
+position = Vector2(184, 386)
 
 [node name="level_ui" parent="." unique_id=1968522425 instance=ExtResource("5_0unm6")]
 
