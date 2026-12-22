@@ -183,6 +183,7 @@ horizontal_alignment = 1
 
 [node name="ItemUsed" type="AudioStreamPlayer" parent="." unique_id=981852918]
 stream = ExtResource("4_eu2e1")
+bus = &"Sound_effects"
 
 [node name="DeadText" type="RichTextLabel" parent="." unique_id=535894755]
 visible = false
