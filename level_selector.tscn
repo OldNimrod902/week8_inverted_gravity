@@ -223,24 +223,6 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_h538p")
 sources/1 = SubResource("TileSetAtlasSource_fgv24")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gcooo"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.0006898099, 0.12951484, 0.53092813, 1)
-border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
-expand_margin_left = 8.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7d84g"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
-corner_detail = 5
-expand_margin_right = 8.0
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_04hp8"]
 atlas = ExtResource("2_gcooo")
 region = Rect2(0, 0, 16, 16)
@@ -253,15 +235,6 @@ region = Rect2(112, 0, 16, 16)
 atlas = ExtResource("2_gcooo")
 region = Rect2(64, 0, 16, 16)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fhh5r"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.0006898099, 0.12951484, 0.53092813, 1)
-border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
-expand_margin_left = 8.0
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_h538p"]
 atlas = ExtResource("2_gcooo")
 region = Rect2(32, 32, 16, 16)
@@ -269,22 +242,6 @@ region = Rect2(32, 32, 16, 16)
 [sub_resource type="AtlasTexture" id="AtlasTexture_fgv24"]
 atlas = ExtResource("2_gcooo")
 region = Rect2(112, 128, 16, 16)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h538p"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.00023699582, 0.058278754, 0.30789033, 1)
-border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fgv24"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
-corner_detail = 5
 
 [sub_resource type="Animation" id="Animation_h538p"]
 length = 0.001
@@ -354,8 +311,6 @@ theme_override_constants/h_separation = 16
 theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_2db0o")
 theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
-theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
 text = "LEVEL 1"
 icon = SubResource("AtlasTexture_04hp8")
 alignment = 0
@@ -380,8 +335,6 @@ theme_override_constants/h_separation = 16
 theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_2db0o")
 theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
-theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
 text = "LEVEL 2"
 icon = SubResource("AtlasTexture_8hlpj")
 alignment = 0
@@ -406,8 +359,6 @@ theme_override_constants/h_separation = 16
 theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_2db0o")
 theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("StyleBoxFlat_gcooo")
-theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
 text = "LEVEL 3"
 icon = SubResource("AtlasTexture_qhnv2")
 alignment = 0
@@ -432,8 +383,6 @@ theme_override_constants/h_separation = 16
 theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_2db0o")
 theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("StyleBoxFlat_fhh5r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
 text = "LEVEL 4"
 icon = SubResource("AtlasTexture_h538p")
 alignment = 0
@@ -458,8 +407,6 @@ theme_override_constants/h_separation = 16
 theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_2db0o")
 theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("StyleBoxFlat_fhh5r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_7d84g")
 text = "LEVEL 5"
 icon = SubResource("AtlasTexture_fgv24")
 alignment = 0
@@ -529,8 +476,6 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_h538p")
-theme_override_styles/hover = SubResource("StyleBoxFlat_fgv24")
 text = "Back"
 icon = ExtResource("3_3o3bh")
 alignment = 0

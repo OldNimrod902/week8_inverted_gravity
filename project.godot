@@ -36,6 +36,7 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
 [gui]
 
+theme/custom="uid://cekyrx4i05avr"
 theme/custom_font="uid://du4nrfnwhar28"
 
 [input]

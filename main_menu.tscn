@@ -5,10 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_glbon"]
 [ext_resource type="Texture2D" uid="uid://d344kqldlbekf" path="res://assets/logo.png" id="3_fu7sn"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="3_nlkkf"]
+[ext_resource type="FontFile" uid="uid://du4nrfnwhar28" path="res://assets/fonts/PixelOperator8.ttf" id="4_0k4wn"]
+[ext_resource type="Texture2D" uid="uid://b5s3ncmsnme72" path="res://assets/ui_buttons/Button_sheet.png" id="5_j5v2v"]
 [ext_resource type="Texture2D" uid="uid://ppv3kixaqfxi" path="res://assets/ui_buttons/Play.png" id="5_nlkkf"]
-[ext_resource type="Texture2D" uid="uid://cafa60bp7n7xk" path="res://assets/ui_buttons/Settings.png" id="6_8qtwp"]
-[ext_resource type="Texture2D" uid="uid://cwfdb87sns02n" path="res://assets/ui_buttons/Close.png" id="7_0o4t1"]
-[ext_resource type="Texture2D" uid="uid://chwo4cpmvs70f" path="res://assets/ui_buttons/Achievements.png" id="7_dy7ct"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qe12f"]
 texture = ExtResource("2_glbon")
@@ -224,21 +223,88 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_qe12f")
 sources/1 = SubResource("TileSetAtlasSource_8qtwp")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dy7ct"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xt8jj"]
 content_margin_left = 4.0
 content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
-bg_color = Color(0.00023699582, 0.058278754, 0.30789033, 1)
-border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0o4t1"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
+bg_color = Color(0.1, 0.1, 0.1, 0.3)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
 corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wguna"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0.75)
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hxref"]
+texture = ExtResource("5_j5v2v")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 18.0
+region_rect = Rect2(288, 0, 144, 48)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b366n"]
+texture = ExtResource("5_j5v2v")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 18.0
+region_rect = Rect2(0, 0, 144, 48)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5ulul"]
+texture = ExtResource("5_j5v2v")
+texture_margin_left = 12.0
+texture_margin_top = 15.0
+texture_margin_right = 12.0
+texture_margin_bottom = 15.0
+region_rect = Rect2(144, 0, 144, 48)
+
+[sub_resource type="Theme" id="Theme_iotk1"]
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_focus_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/align_to_largest_stylebox = 0
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 0
+Button/font_sizes/font_size = 16
+Button/fonts/font = ExtResource("4_0k4wn")
+Button/styles/disabled = SubResource("StyleBoxFlat_xt8jj")
+Button/styles/focus = SubResource("StyleBoxFlat_wguna")
+Button/styles/hover = SubResource("StyleBoxTexture_hxref")
+Button/styles/normal = SubResource("StyleBoxTexture_b366n")
+Button/styles/pressed = SubResource("StyleBoxTexture_5ulul")
 
 [node name="Control" type="Control" unique_id=222969294]
 layout_mode = 3
@@ -266,12 +332,11 @@ offset_left = 144.0
 offset_top = 440.0
 offset_right = 352.0
 offset_bottom = 544.0
+theme = SubResource("Theme_iotk1")
 theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_fonts/font = ExtResource("1_06t4h")
 theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "PLAY"
 icon = ExtResource("5_nlkkf")
 alignment = 0
@@ -287,10 +352,7 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Settings"
-icon = ExtResource("6_8qtwp")
 alignment = 0
 expand_icon = true
 
@@ -304,10 +366,7 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Tutorial"
-icon = ExtResource("7_dy7ct")
 alignment = 0
 expand_icon = true
 
@@ -321,10 +380,7 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Close"
-icon = ExtResource("7_0o4t1")
 alignment = 0
 expand_icon = true
 
@@ -338,10 +394,7 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_dy7ct")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "Credits"
-icon = ExtResource("7_dy7ct")
 alignment = 0
 expand_icon = true
 

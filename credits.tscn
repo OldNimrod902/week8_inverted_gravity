@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://30en7ta6byjw" path="res://credits.gd" id="1_j6beo"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_4av4j"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="3_5em78"]
-[ext_resource type="Texture2D" uid="uid://pr3hyy7g8hv2" path="res://assets/ui_buttons/Back.png" id="4_h30m1"]
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="5_3mii5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r4875"]
@@ -220,22 +219,6 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_r4875")
 sources/1 = SubResource("TileSetAtlasSource_g735x")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_604bw"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.00023699582, 0.058278754, 0.30789033, 1)
-border_color = Color(0.2221531, 0.58579785, 0.99999994, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0343s"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0, 0.19812685, 0.49967468, 0.6)
-corner_detail = 5
-
 [node name="credits" type="Control" unique_id=1487115983]
 layout_mode = 3
 anchors_preset = 15
@@ -266,10 +249,7 @@ theme_override_constants/h_separation = 8
 theme_override_constants/icon_max_width = 36
 theme_override_constants/line_spacing = 0
 theme_override_font_sizes/font_size = 20
-theme_override_styles/normal = SubResource("StyleBoxFlat_604bw")
-theme_override_styles/hover = SubResource("StyleBoxFlat_0343s")
 text = "Back"
-icon = ExtResource("4_h30m1")
 alignment = 0
 expand_icon = true
 
