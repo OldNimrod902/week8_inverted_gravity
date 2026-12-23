@@ -13,9 +13,9 @@ var starter_gravity_changes
 var starter_gravity
 
 func _ready() -> void:
-	Global.max_gravity_change = 30
+	Global.max_gravity_change = 3
 	starter_gravity = 1
-	starter_gravity_changes = 30
+	starter_gravity_changes = 1
 	Global.current_gravity_changes = starter_gravity_changes
 	Global.canReverseGravity = true
 	
