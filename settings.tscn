@@ -284,7 +284,7 @@ bbcode_enabled = true
 text = "AUDIO SETTINGS"
 vertical_alignment = 1
 
-[node name="Audio_title2" type="RichTextLabel" parent="." unique_id=1914099692]
+[node name="Controls_title" type="RichTextLabel" parent="." unique_id=1914099692]
 layout_mode = 1
 offset_left = 640.0
 offset_top = 152.0
@@ -297,7 +297,7 @@ bbcode_enabled = true
 text = "CONTROLS"
 vertical_alignment = 1
 
-[node name="Audio_title3" type="RichTextLabel" parent="." unique_id=491491797]
+[node name="controls_kb" type="RichTextLabel" parent="." unique_id=491491797]
 layout_mode = 1
 offset_left = 640.0
 offset_top = 218.0
@@ -313,6 +313,25 @@ text = "[bgcolor=#383838][b]A[/b][/bgcolor] [bgcolor=#383838][b]<[/b][/bgcolor] 
 [bgcolor=#383838][b]SHIFT[/b][/bgcolor] Use Gravity Changer
 [bgcolor=#383838][b]E[/b][/bgcolor] Use item
 [bgcolor=#383838][b]TAB[/b][/bgcolor] [bgcolor=#383838][b]ESC[/b][/bgcolor] Pause"
+
+[node name="controls_xbox" type="RichTextLabel" parent="." unique_id=2089399393]
+visible = false
+layout_mode = 1
+offset_left = 640.0
+offset_top = 218.0
+offset_right = 1152.0
+offset_bottom = 568.0
+theme_override_constants/line_separation = 15
+theme_override_fonts/bold_font = ExtResource("3_cj1lu")
+theme_override_font_sizes/normal_font_size = 26
+bbcode_enabled = true
+text = "[bgcolor=#383838][b]D-PAD <[/b][/bgcolor] Left
+[bgcolor=#383838][b]D-PAD >[/b][/bgcolor] Right
+[color=#00C921][bgcolor=#383838][b]A[/b][/bgcolor][/color] Jump
+[color=#E8FF00][bgcolor=#383838][b]Y[/b][/bgcolor][/color] Use Gravity Changer
+[color=#2B79FF][bgcolor=#383838][b]X[/b][/bgcolor][/color] Use item
+[bgcolor=#383838][b]MENU[/b][/bgcolor] Pause
+You can also move with the [bgcolor=#383838][b]LEFT STICK[/b][/bgcolor]."
 
 [node name="HSlider_master" type="HSlider" parent="." unique_id=369717360]
 layout_mode = 1
@@ -398,7 +417,16 @@ bbcode_enabled = true
 text = "Music"
 vertical_alignment = 1
 
+[node name="input_switch_button" type="Button" parent="." unique_id=292796182]
+layout_mode = 0
+offset_left = 888.0
+offset_top = 152.0
+offset_right = 1166.0
+offset_bottom = 208.0
+text = "SWITCH INPUT METHOD"
+
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
 [connection signal="value_changed" from="HSlider_master" to="." method="_on_master_value_changed"]
 [connection signal="value_changed" from="HSlider_sfx" to="." method="_on_sfx_value_changed"]
 [connection signal="value_changed" from="HSlider_music" to="." method="_on_music_value_changed"]
+[connection signal="pressed" from="input_switch_button" to="." method="_on_input_switch_button_pressed"]

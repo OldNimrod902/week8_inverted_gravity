@@ -170,7 +170,7 @@ clip_contents = false
 layout_mode = 0
 offset_left = 144.0
 offset_top = 16.0
-offset_right = 200.0
+offset_right = 334.0
 offset_bottom = 41.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6666667)
 theme_override_constants/shadow_offset_x = 1
@@ -179,7 +179,6 @@ theme_override_font_sizes/normal_font_size = 16
 theme_override_font_sizes/bold_font_size = 14
 bbcode_enabled = true
 text = "[bgcolor=#383838][b]TAB[/b][/bgcolor]"
-horizontal_alignment = 1
 
 [node name="ItemUsed" type="AudioStreamPlayer" parent="." unique_id=981852918]
 stream = ExtResource("4_eu2e1")

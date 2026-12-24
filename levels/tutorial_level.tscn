@@ -304,21 +304,35 @@ theme_override_fonts/normal_font = ExtResource("6_16x8o")
 theme_override_fonts/bold_font = ExtResource("7_ylsy7")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
-text = "[bgcolor=#383838][b]SPACE[/b][/bgcolor] jump"
+text = "[bgcolor=#383838][b]SPACE[/b][/bgcolor] / [color=#00C921][bgcolor=#383838][b]A[/b][/bgcolor][/color] jump"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="TutorialText3" type="RichTextLabel" parent="." unique_id=1311627909]
 offset_left = 1369.0
 offset_top = 312.0
-offset_right = 1795.0
+offset_right = 1838.0
 offset_bottom = 448.0
 theme_override_constants/line_separation = 10
 theme_override_fonts/normal_font = ExtResource("6_16x8o")
 theme_override_fonts/bold_font = ExtResource("7_ylsy7")
 theme_override_font_sizes/normal_font_size = 18
 bbcode_enabled = true
-text = " [bgcolor=#383838][b]SHIFT[/b][/bgcolor] use Gravity Changer"
+text = " [bgcolor=#383838][b]SHIFT[/b][/bgcolor] / [color=#E8FF00][bgcolor=#383838][b]Y[/b][/bgcolor][/color] use Gravity Changer"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TutorialText5" type="RichTextLabel" parent="." unique_id=399707590]
+offset_left = 2025.0
+offset_top = 300.0
+offset_right = 2494.0
+offset_bottom = 436.0
+theme_override_constants/line_separation = 10
+theme_override_fonts/normal_font = ExtResource("6_16x8o")
+theme_override_fonts/bold_font = ExtResource("7_ylsy7")
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+text = " [bgcolor=#383838][b]E[/b][/bgcolor] / [color=#2B79FF][bgcolor=#383838][b]X[/b][/bgcolor][/color] use item"
 horizontal_alignment = 1
 vertical_alignment = 1
 
