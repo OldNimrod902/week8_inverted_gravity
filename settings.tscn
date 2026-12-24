@@ -233,7 +233,7 @@ script = ExtResource("1_gc0em")
 layout_mode = 0
 offset_right = 1816.0
 offset_bottom = 1032.0
-color = Color(0, 0.48462158, 0.32929218, 1)
+color = Color(0, 0.79782027, 0.76497006, 1)
 
 [node name="Ground" type="TileMapLayer" parent="." unique_id=276621561]
 scale = Vector2(3.4790905, 3.465495)
@@ -273,31 +273,53 @@ horizontal_alignment = 1
 
 [node name="Audio_title" type="RichTextLabel" parent="." unique_id=303676838]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -552.0
-offset_top = 144.0
-offset_right = 552.0
-offset_bottom = 200.0
-grow_horizontal = 2
+offset_left = 128.0
+offset_top = 152.0
+offset_right = 640.0
+offset_bottom = 208.0
 theme_override_fonts/normal_font = ExtResource("3_cj1lu")
 theme_override_fonts/bold_font = ExtResource("3_cj1lu")
 theme_override_font_sizes/normal_font_size = 26
 bbcode_enabled = true
 text = "AUDIO SETTINGS"
-horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Audio_title2" type="RichTextLabel" parent="." unique_id=1914099692]
+layout_mode = 1
+offset_left = 640.0
+offset_top = 152.0
+offset_right = 1152.0
+offset_bottom = 208.0
+theme_override_fonts/normal_font = ExtResource("3_cj1lu")
+theme_override_fonts/bold_font = ExtResource("3_cj1lu")
+theme_override_font_sizes/normal_font_size = 26
+bbcode_enabled = true
+text = "CONTROLS"
+vertical_alignment = 1
+
+[node name="Audio_title3" type="RichTextLabel" parent="." unique_id=491491797]
+layout_mode = 1
+offset_left = 640.0
+offset_top = 218.0
+offset_right = 1152.0
+offset_bottom = 512.0
+theme_override_constants/line_separation = 15
+theme_override_fonts/bold_font = ExtResource("3_cj1lu")
+theme_override_font_sizes/normal_font_size = 26
+bbcode_enabled = true
+text = "[bgcolor=#383838][b]A[/b][/bgcolor] [bgcolor=#383838][b]<[/b][/bgcolor] Left
+[bgcolor=#383838][b]D[/b][/bgcolor] [bgcolor=#383838][b]>[/b][/bgcolor] Right
+[bgcolor=#383838][b]W[/b][/bgcolor] [bgcolor=#383838][b]^[/b][/bgcolor] [bgcolor=#383838][b]SPACE[/b][/bgcolor] Jump
+[bgcolor=#383838][b]SHIFT[/b][/bgcolor] Use Gravity Changer
+[bgcolor=#383838][b]E[/b][/bgcolor] Use item
+[bgcolor=#383838][b]TAB[/b][/bgcolor] [bgcolor=#383838][b]ESC[/b][/bgcolor] Pause"
 
 [node name="HSlider_master" type="HSlider" parent="." unique_id=369717360]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -440.0
-offset_top = 248.0
-offset_right = 440.0
-offset_bottom = 280.0
-grow_horizontal = 2
+offset_left = 128.0
+offset_top = 256.0
+offset_right = 616.0
+offset_bottom = 288.0
 min_value = 0.001
 max_value = 1.0
 step = 0.001
@@ -308,9 +330,9 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -552.0
+offset_left = -244.0
 offset_top = -38.0
-offset_right = 552.0
+offset_right = 244.0
 offset_bottom = 2.0
 grow_horizontal = 2
 theme_override_fonts/normal_font = ExtResource("5_cj1lu")
@@ -318,18 +340,14 @@ theme_override_fonts/bold_font = ExtResource("3_cj1lu")
 theme_override_font_sizes/normal_font_size = 22
 bbcode_enabled = true
 text = "Master Audio"
-horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="HSlider_sfx" type="HSlider" parent="." unique_id=1567976220]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -440.0
-offset_top = 360.0
-offset_right = 440.0
-offset_bottom = 392.0
-grow_horizontal = 2
+offset_left = 128.0
+offset_top = 336.0
+offset_right = 616.0
+offset_bottom = 368.0
 min_value = 0.001
 max_value = 1.0
 step = 0.001
@@ -340,9 +358,9 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -552.0
+offset_left = -244.0
 offset_top = -38.0
-offset_right = 552.0
+offset_right = 244.0
 offset_bottom = 2.0
 grow_horizontal = 2
 theme_override_fonts/normal_font = ExtResource("5_cj1lu")
@@ -350,18 +368,14 @@ theme_override_fonts/bold_font = ExtResource("3_cj1lu")
 theme_override_font_sizes/normal_font_size = 22
 bbcode_enabled = true
 text = "SFX"
-horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="HSlider_music" type="HSlider" parent="." unique_id=468133971]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -440.0
-offset_top = 472.0
-offset_right = 440.0
-offset_bottom = 504.0
-grow_horizontal = 2
+offset_left = 128.0
+offset_top = 416.0
+offset_right = 616.0
+offset_bottom = 448.0
 min_value = 0.001
 max_value = 1.0
 step = 0.001
@@ -372,9 +386,9 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -552.0
+offset_left = -244.0
 offset_top = -38.0
-offset_right = 552.0
+offset_right = 244.0
 offset_bottom = 2.0
 grow_horizontal = 2
 theme_override_fonts/normal_font = ExtResource("5_cj1lu")
@@ -382,7 +396,7 @@ theme_override_fonts/bold_font = ExtResource("3_cj1lu")
 theme_override_font_sizes/normal_font_size = 22
 bbcode_enabled = true
 text = "Music"
-horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
 [connection signal="value_changed" from="HSlider_master" to="." method="_on_master_value_changed"]
