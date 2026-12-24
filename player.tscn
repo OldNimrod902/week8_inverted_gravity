@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bk6lpr03yk1lr" path="res://assets/sprites/knight.png" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://dewkk8kldd0t2" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="AudioStream" uid="uid://chgk1srj8pqwq" path="res://assets/sounds/jump.wav" id="3_i3pqv"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
 atlas = ExtResource("1_4flbx")
@@ -275,3 +276,8 @@ shape = SubResource("RectangleShape2D_x1h7o")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1766598905]
 position = Vector2(24, 20)
 shape = SubResource("RectangleShape2D_onrkg")
+
+[node name="jump_sound" type="AudioStreamPlayer" parent="." unique_id=2074138611]
+stream = ExtResource("3_i3pqv")
+volume_db = -13.64
+bus = &"Sound_effects"

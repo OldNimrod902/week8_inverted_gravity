@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 @onready var animation = $AnimatedSprite2D
+@onready var jump_sound = $jump_sound
 
 const SPEED = 350.0
 const JUMP_VELOCITY = -500.0
@@ -16,6 +17,7 @@ func _physics_process(delta: float) -> void:
 
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY * gravity_modifier
+		jump_sound.play()
 
 	if Input.is_action_just_pressed("gravity_change") and Global.canReverseGravity:
 		gravity_modifier = gravity_modifier * (-1)

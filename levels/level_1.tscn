@@ -294,6 +294,7 @@ shape = SubResource("RectangleShape2D_oqlok")
 
 [node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=1294970184]
 stream = ExtResource("13_nmsli")
+bus = &"Sound_effects"
 
 [node name="Level_complete_area" type="Area2D" parent="." unique_id=2104208445]
 position = Vector2(6016, 112)
