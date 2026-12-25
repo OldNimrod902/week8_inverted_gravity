@@ -385,7 +385,7 @@ icon = ExtResource("5_nlkkf")
 alignment = 0
 expand_icon = true
 
-[node name="PlayButtonXmas2" type="Button" parent="." unique_id=161891436]
+[node name="PlayButtonXmas1" type="Button" parent="." unique_id=161891436]
 layout_mode = 0
 offset_left = 696.0
 offset_top = 360.0
@@ -404,26 +404,7 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "1"
 expand_icon = true
 
-[node name="PlayButtonXmas5" type="Button" parent="." unique_id=402248816]
-layout_mode = 0
-offset_left = 880.0
-offset_top = 512.0
-offset_right = 1128.0
-offset_bottom = 568.0
-theme = SubResource("Theme_iotk1")
-theme_override_colors/font_color = Color(1.4740043e-07, 0.14805606, 0.102791004, 1)
-theme_override_constants/h_separation = 8
-theme_override_constants/icon_max_width = 36
-theme_override_constants/line_spacing = 7
-theme_override_fonts/font = ExtResource("1_06t4h")
-theme_override_font_sizes/font_size = 22
-theme_override_styles/normal = SubResource("StyleBoxTexture_0o4t1")
-theme_override_styles/pressed = SubResource("StyleBoxTexture_dy7ct")
-theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
-text = "4"
-expand_icon = true
-
-[node name="PlayButtonXmas3" type="Button" parent="." unique_id=1612545572]
+[node name="PlayButtonXmas2" type="Button" parent="." unique_id=1612545572]
 layout_mode = 0
 offset_left = 880.0
 offset_top = 360.0
@@ -442,7 +423,7 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "2"
 expand_icon = true
 
-[node name="PlayButtonXmas4" type="Button" parent="." unique_id=560474176]
+[node name="PlayButtonXmas3" type="Button" parent="." unique_id=560474176]
 layout_mode = 0
 offset_left = 696.0
 offset_top = 448.0
@@ -461,7 +442,26 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "3"
 expand_icon = true
 
-[node name="PlayButtonXmas6" type="Button" parent="." unique_id=1815496961]
+[node name="PlayButtonXmas4" type="Button" parent="." unique_id=402248816]
+layout_mode = 0
+offset_left = 880.0
+offset_top = 512.0
+offset_right = 1128.0
+offset_bottom = 568.0
+theme = SubResource("Theme_iotk1")
+theme_override_colors/font_color = Color(1.4740043e-07, 0.14805606, 0.102791004, 1)
+theme_override_constants/h_separation = 8
+theme_override_constants/icon_max_width = 36
+theme_override_constants/line_spacing = 7
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxTexture_0o4t1")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dy7ct")
+theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
+text = "4"
+expand_icon = true
+
+[node name="PlayButtonXmas5" type="Button" parent="." unique_id=1815496961]
 layout_mode = 0
 offset_left = 952.0
 offset_top = 360.0
@@ -572,11 +572,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
-[connection signal="pressed" from="PlayButtonXmas2" to="." method="_on_play_button_xmas_pressed"]
-[connection signal="pressed" from="PlayButtonXmas5" to="." method="_on_play_button_xmas_pressed"]
-[connection signal="pressed" from="PlayButtonXmas3" to="." method="_on_play_button_xmas_pressed"]
-[connection signal="pressed" from="PlayButtonXmas4" to="." method="_on_play_button_xmas_pressed"]
-[connection signal="pressed" from="PlayButtonXmas6" to="." method="_on_play_button_xmas_pressed"]
+[connection signal="pressed" from="PlayButtonXmas1" to="." method="_on_play_button_xmas_pressed"]
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="TutorialButton" to="." method="_on_tutorial_button_pressed"]
 [connection signal="pressed" from="CloseButton" to="." method="_on_close_button_pressed"]
