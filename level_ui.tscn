@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://duoh6wlkxixb6" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_ktgpk"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="2_awnb2"]
 [ext_resource type="AudioStream" uid="uid://bpmhgjoo53u3j" path="res://assets/sounds/power_up.wav" id="4_eu2e1"]
+[ext_resource type="AudioStream" uid="uid://d3iaekkbleuj" path="res://assets/music/time_for_adventure.mp3" id="5_1aqf8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_x1h7o"]
 atlas = ExtResource("2_awnb2")
@@ -326,6 +327,10 @@ theme_override_font_sizes/font_size = 22
 text = "RETURN TO MAIN MENU"
 alignment = 0
 expand_icon = true
+
+[node name="musicplayer" type="AudioStreamPlayer" parent="." unique_id=11823763]
+stream = ExtResource("5_1aqf8")
+bus = &"Music"
 
 [connection signal="pressed" from="PauseButton" to="." method="_on_pause_button_pressed"]
 [connection signal="pressed" from="PauseMenu/ResumeButton" to="." method="_on_resume_button_pressed"]

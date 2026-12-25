@@ -9,12 +9,14 @@ extends CanvasLayer
 @onready var keybind_pause = $PauseButton/keybind_pause
 @onready var keybind_inventory = $inventory/keybind_inventory
 @onready var keybind_reverse = $Reverse_bar/keybind_reverse
+@onready var music = $musicplayer
 
 func _ready() -> void:
 	if Global.isInputController:
 		keybind_pause.text = "[bgcolor=#383838][b]MENU BUTTON[/b][/bgcolor]"
 		keybind_inventory.text = "[color=#2B79FF][bgcolor=#383838][b]X[/b][/bgcolor][/color]"
 		keybind_reverse.text = "[color=#E8FF00][bgcolor=#383838][b]Y[/b][/bgcolor][/color]"
+	music.play()
 
 func _process(delta: float) -> void:
 	var atlas := inventory_item.texture as AtlasTexture
