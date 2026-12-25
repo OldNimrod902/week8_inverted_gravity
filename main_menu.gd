@@ -1,11 +1,26 @@
 extends Control
 
+@onready var check_1 = $PlayButtonXmas1/checkmark
+@onready var check_2 = $PlayButtonXmas2/checkmark
+@onready var check_3 = $PlayButtonXmas3/checkmark
+@onready var check_4 = $PlayButtonXmas4/checkmark
+@onready var check_5 = $PlayButtonXmas5/checkmark
+
 func _ready() -> void:
 	pass
 
 
 func _process(delta: float) -> void:
-	pass
+	if Global.completed_winter_levels[0] == 1:
+		check_1.show()
+	if Global.completed_winter_levels[1] == 1:
+		check_2.show()
+	if Global.completed_winter_levels[2] == 1:
+		check_3.show()
+	if Global.completed_winter_levels[3] == 1:
+		check_4.show()
+	if Global.completed_winter_levels[4] == 1:
+		check_5.show()
 
 
 func _on_play_button_pressed() -> void:

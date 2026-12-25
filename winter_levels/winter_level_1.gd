@@ -22,7 +22,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	UI_quest_title.text = "[color=lightblue]FESTIVE LEVEL 1"
-	UI_quest_text.text = "It's cold out here"
+	UI_quest_text.text = "It's so cold that all the fruits froze"
 	if Input.is_action_just_pressed("gravity_change") and Global.canReverseGravity:
 		Global.current_gravity_changes -= 1
 	if Global.current_gravity_changes == 0:
@@ -50,5 +50,6 @@ func reset_level():
 
 func _on_entered_level_complete_area() -> void:
 	UI_completion_message.show()
+	Global.completed_winter_levels[0]=1
 	await wait(3)
 	get_tree().change_scene_to_file("res://main_menu.tscn")

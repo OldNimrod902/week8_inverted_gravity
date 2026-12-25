@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://b5s3ncmsnme72" path="res://assets/ui_buttons/Button_sheet.png" id="5_j5v2v"]
 [ext_resource type="Texture2D" uid="uid://ppv3kixaqfxi" path="res://assets/ui_buttons/Play.png" id="5_nlkkf"]
 [ext_resource type="Texture2D" uid="uid://bxyc5vsg0e6bk" path="res://assets/ui_buttons/Button_sheet_festive.png" id="8_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://kabsvftwmllk" path="res://assets/ui_buttons/checkmark.png" id="9_0o4t1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qe12f"]
 texture = ExtResource("2_glbon")
@@ -404,6 +405,15 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "1"
 expand_icon = true
 
+[node name="checkmark" type="TextureRect" parent="PlayButtonXmas1" unique_id=1802351564]
+visible = false
+layout_mode = 0
+offset_left = 122.0
+offset_top = 11.0
+offset_right = 170.0
+offset_bottom = 59.0
+texture = ExtResource("9_0o4t1")
+
 [node name="PlayButtonXmas2" type="Button" parent="." unique_id=1612545572]
 layout_mode = 0
 offset_left = 880.0
@@ -422,6 +432,15 @@ theme_override_styles/pressed = SubResource("StyleBoxTexture_dy7ct")
 theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "2"
 expand_icon = true
+
+[node name="checkmark" type="TextureRect" parent="PlayButtonXmas2" unique_id=1162161456]
+visible = false
+layout_mode = 0
+offset_left = 8.0
+offset_top = 80.0
+offset_right = 56.0
+offset_bottom = 128.0
+texture = ExtResource("9_0o4t1")
 
 [node name="PlayButtonXmas3" type="Button" parent="." unique_id=560474176]
 layout_mode = 0
@@ -442,6 +461,15 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "3"
 expand_icon = true
 
+[node name="checkmark" type="TextureRect" parent="PlayButtonXmas3" unique_id=72805121]
+visible = false
+layout_mode = 0
+offset_left = 122.0
+offset_top = 56.0
+offset_right = 170.0
+offset_bottom = 104.0
+texture = ExtResource("9_0o4t1")
+
 [node name="PlayButtonXmas4" type="Button" parent="." unique_id=402248816]
 layout_mode = 0
 offset_left = 880.0
@@ -461,6 +489,14 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "4"
 expand_icon = true
 
+[node name="checkmark" type="TextureRect" parent="PlayButtonXmas4" unique_id=833121362]
+visible = false
+layout_mode = 0
+offset_left = 189.0
+offset_right = 237.0
+offset_bottom = 48.0
+texture = ExtResource("9_0o4t1")
+
 [node name="PlayButtonXmas5" type="Button" parent="." unique_id=1815496961]
 layout_mode = 0
 offset_left = 952.0
@@ -479,6 +515,15 @@ theme_override_styles/pressed = SubResource("StyleBoxTexture_dy7ct")
 theme_override_styles/hover = SubResource("StyleBoxTexture_0k4wn")
 text = "5"
 expand_icon = true
+
+[node name="checkmark" type="TextureRect" parent="PlayButtonXmas5" unique_id=1132411401]
+visible = false
+layout_mode = 0
+offset_left = 117.0
+offset_top = 80.0
+offset_right = 165.0
+offset_bottom = 128.0
+texture = ExtResource("9_0o4t1")
 
 [node name="SettingsButton" type="Button" parent="." unique_id=694021842]
 layout_mode = 0
@@ -556,9 +601,9 @@ texture = ExtResource("3_fu7sn")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1872206374]
 layout_mode = 0
-offset_left = 696.0
+offset_left = 640.0
 offset_top = 280.0
-offset_right = 1128.0
+offset_right = 1184.0
 offset_bottom = 344.0
 theme_override_colors/default_color = Color(1.5883148e-06, 0.5964318, 0.41394863, 1)
 theme_override_colors/font_shadow_color = Color(0, 0.14117648, 0.11764706, 0.63529414)
@@ -567,7 +612,7 @@ theme_override_constants/shadow_offset_x = 2
 theme_override_constants/shadow_offset_y = 2
 theme_override_fonts/normal_font = ExtResource("1_06t4h")
 theme_override_font_sizes/normal_font_size = 24
-text = "FESTIVE LEVELS"
+text = "FROZEN JUICE LEVELS"
 horizontal_alignment = 1
 vertical_alignment = 1
 
