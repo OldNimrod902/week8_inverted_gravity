@@ -22,7 +22,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	UI_quest_title.text = "[color=lightblue]FESTIVE LEVEL 1"
-	UI_quest_text.text = "description"
+	UI_quest_text.text = "It's cold out here"
 	if Input.is_action_just_pressed("gravity_change") and Global.canReverseGravity:
 		Global.current_gravity_changes -= 1
 	if Global.current_gravity_changes == 0:
