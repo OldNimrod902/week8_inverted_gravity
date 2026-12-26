@@ -49,3 +49,15 @@ func _on_play_button_xmas_pressed() -> void:
 
 func _on_play_button_xmas_2_pressed() -> void:
 	get_tree().change_scene_to_file("res://winter_levels/winter_level_2.tscn")
+
+
+func _on_play_button_xmas_3_pressed() -> void:
+	get_tree().change_scene_to_file("res://winter_levels/winter_level_3.tscn")
+
+
+func _on_play_button_xmas_4_pressed() -> void:
+	get_tree().change_scene_to_file("res://winter_levels/winter_level_4.tscn")
+
+
+func _on_play_button_xmas_5_pressed() -> void:
+	get_tree().change_scene_to_file("res://winter_levels/winter_level_5.tscn")
