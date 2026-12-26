@@ -618,6 +618,7 @@ vertical_alignment = 1
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="PlayButtonXmas1" to="." method="_on_play_button_xmas_pressed"]
+[connection signal="pressed" from="PlayButtonXmas2" to="." method="_on_play_button_xmas_2_pressed"]
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="TutorialButton" to="." method="_on_tutorial_button_pressed"]
 [connection signal="pressed" from="CloseButton" to="." method="_on_close_button_pressed"]
