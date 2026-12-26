@@ -2,32 +2,37 @@
 
 This is a 2D Pixel-art platformer/mini-game made in Godot.
 
-You need to collect fruits, drink juices, change the laws of physics and unlock a better blender at the end (not finished tho). The game has many biomes in pixel art style with more to come later.
+You need to collect fruits, drink juices, change the laws of physics and unlock a better blender at the end. The game has many biomes in pixel art style.
 
-## What works
+## What's new this week
 
-- there are 3 levels completed
+- all 5 of the main levels are finished
+- there is a new expansion: Frozen Juice
+    - Explore 5 new levels
+    - a new biome
+- the overall experiencec is MUCH more polished
+- added controller support (only tested with Xbox Series controller)
+- added background music
+- added a pause menu
+- added a splash screen, custom buttons, etc.
+
+<img width="1373" height="863" alt="image" src="https://github.com/user-attachments/assets/f42946a3-d732-46b5-ad8b-27edaeff084d" />
+
+<img width="807" height="700" alt="image" src="https://github.com/user-attachments/assets/08348c7f-5dad-48c0-ae15-4037b4ea5812" />
+
+
+## What can you do
+
+- explore 5 main levels and 5 all new festive themed levels
 - you can change the direction of gravity
-- there is a credits screen, a level selector screen and a tutorial
+- use keyboard and mouse / controller as input method
+- learn the basics from a tutorial
+- set the games volume
 
 
 <img width="1276" height="712" alt="image" src="https://github.com/user-attachments/assets/dadba309-8434-4743-a7f1-40f255837b16" />
 
 <img width="1272" height="717" alt="image" src="https://github.com/user-attachments/assets/81cdd867-be6d-488d-8d54-ba7e48beb942" />
-
-<img width="1276" height="716" alt="image" src="https://github.com/user-attachments/assets/1c9dcb0d-d9cb-49c6-9906-4bc0e67514f3" />
-
-
-### What doesn't work
-
-- the final 2 levels could not be finished in time
-- the settings menu does not exist yet
-- there are no animations and very little sound effects
-
-
-<img width="1275" height="720" alt="image" src="https://github.com/user-attachments/assets/177a2b03-6050-4b35-8dcf-1cf497a22556" />
-
-<img width="1275" height="715" alt="image" src="https://github.com/user-attachments/assets/0a2bfff5-40a0-4721-9d7d-47451933ea32" />
 
 
 ## How to play
