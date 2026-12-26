@@ -1,14 +1,19 @@
 extends Control
 
-@onready var check_1 = $PlayButtonXmas1/checkmark
-@onready var check_2 = $PlayButtonXmas2/checkmark
-@onready var check_3 = $PlayButtonXmas3/checkmark
-@onready var check_4 = $PlayButtonXmas4/checkmark
-@onready var check_5 = $PlayButtonXmas5/checkmark
+@onready var check_1 = $winter_level_selector/PlayButtonXmas1/checkmark
+@onready var check_2 = $winter_level_selector/PlayButtonXmas2/checkmark
+@onready var check_3 = $winter_level_selector/PlayButtonXmas3/checkmark
+@onready var check_4 = $winter_level_selector/PlayButtonXmas4/checkmark
+@onready var check_5 = $winter_level_selector/PlayButtonXmas5/checkmark
+
+@onready var winter_panel = $winter_level_selector
+@onready var winter_shadow = $winter_shadow
+@onready var winter_button = $winter_button
 
 func _ready() -> void:
 	pass
 
+var isWinterShown = false
 
 func _process(delta: float) -> void:
 	if Global.completed_winter_levels[0] == 1:
@@ -61,3 +66,16 @@ func _on_play_button_xmas_4_pressed() -> void:
 
 func _on_play_button_xmas_5_pressed() -> void:
 	get_tree().change_scene_to_file("res://winter_levels/winter_level_5.tscn")
+
+
+func _on_winter_button_pressed() -> void:
+	isWinterShown = !isWinterShown
+	if isWinterShown:
+		winter_panel.show()
+		winter_shadow.show()
+		winter_button.text = "HIDE"
+	else:
+		winter_panel.hide()
+		winter_shadow.hide() 
+		winter_button.text = "FROZEN JUICE EXPANSION"
+		
