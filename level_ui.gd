@@ -71,6 +71,7 @@ func _on_resume_button_pressed() -> void:
 
 func _on_restart_button_pressed() -> void:
 	get_tree().paused = false
+	Global.current_item = 0
 	get_tree().reload_current_scene()
 
 func _on_exit_button_pressed() -> void:
