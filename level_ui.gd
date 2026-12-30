@@ -6,12 +6,12 @@ extends CanvasLayer
 @onready var warning = $Reverse_bar/warning
 @onready var itemsound = $ItemUsed
 @onready var pause_menu = $PauseMenu
-@onready var keybind_pause = $PauseButton/keybind_pause
-@onready var keybind_inventory = $inventory/keybind_inventory
-@onready var keybind_reverse = $Reverse_bar/keybind_reverse
+@onready var keybind_pause = $Keybinds/keybind_pause
+@onready var keybind_inventory = $Keybinds/keybind_inventory
+@onready var keybind_reverse = $Keybinds/keybind_reverse
 @onready var music = $musicplayer
-@onready var quest_title = $Quest_title
-@onready var quest_text = $Quest_text
+@onready var level_title = $LevelInfo/title
+@onready var level_description = $LevelInfo/description
 
 func _ready() -> void:
 	if Global.isInputController:
@@ -20,8 +20,8 @@ func _ready() -> void:
 		keybind_reverse.text = "[color=#E8FF00][bgcolor=#383838][b]Y[/b][/bgcolor][/color]"
 	music.play()
 	await wait(5)
-	quest_title.hide()
-	quest_text.hide()
+	level_title.hide()
+	level_description.hide()
 
 func _process(delta: float) -> void:
 	var atlas := inventory_item.texture as AtlasTexture

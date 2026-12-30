@@ -1,7 +1,7 @@
 extends Node2D
 
-@onready var UI_quest_title: RichTextLabel = $level_ui/Quest_title
-@onready var UI_quest_text: RichTextLabel = $level_ui/Quest_text
+@onready var UI_quest_title: RichTextLabel = $level_ui/LevelInfo/title
+@onready var UI_quest_text: RichTextLabel = $level_ui/LevelInfo/description
 @onready var UI_death_message = $level_ui/DeadText
 @onready var UI_completion_message = $level_ui/LevelComplete
 @onready var player = $player
