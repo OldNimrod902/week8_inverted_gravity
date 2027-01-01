@@ -5,7 +5,7 @@ extends Node2D
 @export var level_index: int
 @export var max_gravity_changes: int
 @export var starter_gravity_changes: int
-@export var starter_gravity_direction: int
+@export var starter_gravity_direction: int = 1
 
 @onready var UI_quest_title: RichTextLabel = $level_ui/LevelInfo/title
 @onready var UI_quest_text: RichTextLabel = $level_ui/LevelInfo/description
@@ -18,6 +18,7 @@ signal reset_pickups
 signal change_gravity
 
 func _ready() -> void:
+	Global.current_item = 0
 	Global.max_gravity_change = max_gravity_changes
 	if starter_gravity_direction == -1:
 		emit_signal("change_gravity")

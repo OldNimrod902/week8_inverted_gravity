@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://g705xsfhvrts"]
 
-[ext_resource type="Script" uid="uid://c1fccfegvbbks" path="res://levels/level_5.gd" id="1_ldpug"]
+[ext_resource type="Script" uid="uid://c3q0ta2xwkw6g" path="res://level_script.gd" id="1_a58qw"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_v5ho1"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_ldpug"]
 [ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="3_8vr3t"]
@@ -244,7 +244,12 @@ size = Vector2(17120, 138)
 size = Vector2(104, 370)
 
 [node name="level_5" type="Node2D" unique_id=1219134458]
-script = ExtResource("1_ldpug")
+script = ExtResource("1_a58qw")
+level_name = "LEVEL V"
+level_description = "This level has an italian smell to it"
+level_index = 4
+max_gravity_changes = 3
+starter_gravity_changes = 1
 
 [node name="Background_sky" type="TileMapLayer" parent="." unique_id=1338139938]
 scale = Vector2(3.4790905, 3.465495)

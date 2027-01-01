@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://bshtad0xfxkst"]
 
-[ext_resource type="Script" uid="uid://28sbxrvrn56n" path="res://levels/level_4.gd" id="1_ng40l"]
+[ext_resource type="Script" uid="uid://c3q0ta2xwkw6g" path="res://level_script.gd" id="1_04hp8"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_sc6c1"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_ng40l"]
 [ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="3_04hp8"]
@@ -244,7 +244,12 @@ size = Vector2(17120, 138)
 size = Vector2(104, 112)
 
 [node name="level_4" type="Node2D" unique_id=694574118]
-script = ExtResource("1_ng40l")
+script = ExtResource("1_04hp8")
+level_name = "LEVEL FOUR"
+level_description = "Keep in mind that the knight does not posess the ability to swim."
+level_index = 3
+max_gravity_changes = 2
+starter_gravity_changes = 1
 
 [node name="Background_sky" type="TileMapLayer" parent="." unique_id=346881726]
 scale = Vector2(3.4790905, 3.465495)

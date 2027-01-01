@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://bqin1uf1dyqsu"]
 
-[ext_resource type="Script" uid="uid://beu62hjs5c0ld" path="res://levels/level_2.gd" id="1_at1ld"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_dfjjl"]
+[ext_resource type="Script" uid="uid://c3q0ta2xwkw6g" path="res://level_script.gd" id="1_hbb88"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_at1ld"]
 [ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="3_sd18g"]
 [ext_resource type="PackedScene" uid="uid://swdtk1t7oorh" path="res://player.tscn" id="4_vm7no"]
@@ -245,7 +245,13 @@ size = Vector2(17120, 138)
 size = Vector2(104, 112)
 
 [node name="level_2" type="Node2D" unique_id=1045544251]
-script = ExtResource("1_at1ld")
+script = ExtResource("1_hbb88")
+level_name = "LEVEL TWO"
+level_description = "It's so chilly here! Get parkouring so you dont freeze!"
+level_index = 1
+max_gravity_changes = 3
+starter_gravity_changes = 2
+starter_gravity_direction = -1
 
 [node name="Background_sky" type="TileMapLayer" parent="." unique_id=716335807]
 scale = Vector2(3.4790905, 3.465495)

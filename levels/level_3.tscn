@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dtom66c34pl70"]
 
-[ext_resource type="Script" uid="uid://sxaiueey1yvu" path="res://levels/level_3.gd" id="1_jq78i"]
+[ext_resource type="Script" uid="uid://c3q0ta2xwkw6g" path="res://level_script.gd" id="1_lsnkt"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_ofchu"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_jq78i"]
 [ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="3_lsnkt"]
@@ -245,7 +245,12 @@ size = Vector2(17120, 138)
 size = Vector2(104, 112)
 
 [node name="level_3" type="Node2D" unique_id=1787292129]
-script = ExtResource("1_jq78i")
+script = ExtResource("1_lsnkt")
+level_name = "LEVEL THREE"
+level_description = "The leaf has fallen but you shall not"
+level_index = 2
+max_gravity_changes = 8
+starter_gravity_changes = 7
 
 [node name="Background_sky" type="TileMapLayer" parent="." unique_id=523745946]
 scale = Vector2(3.4790905, 3.465495)
