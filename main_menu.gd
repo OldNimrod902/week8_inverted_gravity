@@ -16,15 +16,15 @@ func _ready() -> void:
 var isWinterShown = false
 
 func _process(delta: float) -> void:
-	if Global.completed_winter_levels[0] == 1:
+	if Global.completed_levels[5] == 1:
 		check_1.show()
-	if Global.completed_winter_levels[1] == 1:
+	if Global.completed_levels[6] == 1:
 		check_2.show()
-	if Global.completed_winter_levels[2] == 1:
+	if Global.completed_levels[7] == 1:
 		check_3.show()
-	if Global.completed_winter_levels[3] == 1:
+	if Global.completed_levels[8] == 1:
 		check_4.show()
-	if Global.completed_winter_levels[4] == 1:
+	if Global.completed_levels[9] == 1:
 		check_5.show()
 
 

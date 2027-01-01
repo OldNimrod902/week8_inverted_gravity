@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cf2qsx0t1j25u"]
 
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_3s1k5"]
-[ext_resource type="Script" uid="uid://bmnp2q085ncxo" path="res://winter_levels/winter_level_5.gd" id="1_32ql8"]
+[ext_resource type="Script" uid="uid://c3q0ta2xwkw6g" path="res://level_script.gd" id="1_xvw7a"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_32ql8"]
 [ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="3_gurfh"]
 [ext_resource type="PackedScene" uid="uid://swdtk1t7oorh" path="res://player.tscn" id="4_xvw7a"]
@@ -266,7 +266,12 @@ size = Vector2(17120, 138)
 size = Vector2(73.25, 119.25)
 
 [node name="winter_level_5" type="Node2D" unique_id=1865296976]
-script = ExtResource("1_32ql8")
+script = ExtResource("1_xvw7a")
+level_name = "[color=lightblue]FESTIVE LEVEL 5"
+level_description = "Double trouble"
+level_index = 9
+max_gravity_changes = 3
+starter_gravity_changes = 1
 
 [node name="Background_sky" type="TileMapLayer" parent="." unique_id=619731812]
 scale = Vector2(3.4790905, 3.465495)

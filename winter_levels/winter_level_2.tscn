@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://qdxb2p3550bb"]
 
-[ext_resource type="Script" uid="uid://ow6lnyiw07l4" path="res://winter_levels/winter_level_2.gd" id="1_bhykn"]
+[ext_resource type="Script" uid="uid://c3q0ta2xwkw6g" path="res://level_script.gd" id="1_ebdxk"]
 [ext_resource type="Texture2D" uid="uid://dakwcarx4q0kp" path="res://assets/sprites/world_tileset.png" id="1_v37rc"]
 [ext_resource type="Texture2D" uid="uid://b2d43vt6clpvq" path="res://assets/sprites/platforms.png" id="2_bhykn"]
 [ext_resource type="Script" uid="uid://0u4erlu8k6e1" path="res://levels/camera_2d.gd" id="3_egt0t"]
@@ -267,7 +267,12 @@ size = Vector2(17120, 138)
 size = Vector2(83, 127)
 
 [node name="winter_level_2" type="Node2D" unique_id=777333403]
-script = ExtResource("1_bhykn")
+script = ExtResource("1_ebdxk")
+level_name = "[color=lightblue]FESTIVE LEVEL 2"
+level_description = "Up high in the mountains is where you can find the best Christmas tree"
+level_index = 6
+max_gravity_changes = 5
+starter_gravity_changes = 2
 
 [node name="Background_sky" type="TileMapLayer" parent="." unique_id=57907962]
 scale = Vector2(3.4790905, 3.465495)
